@@ -1,4 +1,5 @@
-These annotations are used to tell the core how to activate your plugin via speech recognition.
+#@Grammar
+This annotation is used to tell the core how to activate your plugin via speech recognition.
 Use them above the corresponding methods.
 
 The syntax is basically [jsgf](https://www.w3.org/TR/jsgf/) with special characters for pre defined grammar rules. 
