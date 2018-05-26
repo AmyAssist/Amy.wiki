@@ -16,9 +16,10 @@ The syntax is basically [jsgf](https://www.w3.org/TR/jsgf/) with special charact
 * `#` - a number from 0 to a million
 
 ## Examples
-`@Grammar(weather (today|tomorrow) at # [#] (AM|PM))`
+`@Grammar(weather (today|tomorrow) [at # [#] (AM|PM)])`
 
 (some) possible sentences corresponding to weather grammar: 
 * "weather today at 10 PM"
 * "weather tomorrow at 9 29 AM"
+* "weather today"
 * etc
