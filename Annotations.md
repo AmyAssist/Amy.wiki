@@ -1,4 +1,4 @@
-#@Grammar
+# @Grammar
 This annotation is used to tell the core how to activate your plugin via speech recognition.
 Use them above the corresponding methods.
 
