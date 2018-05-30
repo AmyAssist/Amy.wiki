@@ -23,7 +23,7 @@ The syntax is basically [jsgf](https://www.w3.org/TR/jsgf/) with special charact
 * try to avoid too many words splitted by an "or" at the same time (word1|word2|word3|word4|..|...)
 
 ### Examples
-`@Grammar(weather (today|tomorrow) [at # [#] (AM|PM)])`
+`@Grammar(weather (today|tomorrow) [at # [#]] (AM|PM)])`
 
 (some) possible sentences corresponding to weather grammar: 
 * "weather today at 10 PM"
