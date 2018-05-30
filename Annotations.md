@@ -9,12 +9,18 @@ The syntax is basically [jsgf](https://www.w3.org/TR/jsgf/) with special charact
 * `[word3]` - word3 is optional
 * `[word4|word5]` - word4 or word5 can be used, but are optional
 * `word6 (word7|word8)` - possible sentences: "word6 word7", "word6 word8"
+* `(word9)+` - word9 on ore more times("at least once")
+* `(word10)*` - word 10 as often as wanted
 
 [jsgf](https://www.w3.org/TR/jsgf/) is capable of much more, but keep it simple. I am not sure if the speech recognition supports more advanced features (like kleene star etc)
 
 ### List of pre defined rules:
 (more to come)
 * `#` - a number from 0 to a million
+
+### Usage hints
+* try to avoid too general keywords like ("turn on" or "activate")
+* try to avoid too many words splitted by an "or" at the same time (word1|word2|word3|word4|..|...)
 
 ### Examples
 `@Grammar(weather (today|tomorrow) [at # [#] (AM|PM)])`
