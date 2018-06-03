@@ -6,9 +6,9 @@ The communication between all Nodes is done with MQTT.
 
 ![Hardware Diagram](https://raw.githubusercontent.com/wiki/AmyAssist/Amy/AmyHardwareDiagram.png)
 
-#Software
-##Components
+# Software
+## Components
 ![Component Diagram](https://raw.githubusercontent.com/wiki/AmyAssist/Amy/AmyArchitecture.png)
 
-##Classes
+## Classes
 Detailed information about the classes can be found in the JavaDoc.
