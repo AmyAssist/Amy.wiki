@@ -27,7 +27,7 @@ class SimpleService {
 
 ## `@Reference`
 The `@Reference`-Annotation declares the runtime dependencies of Service implementation.
-The DI hide implementation details of dependencies, so a Service only have tho know the interface of the dependency and not the class that implements that interface.
+The DI hide implementation details of dependencies, so a Service only has to know the interface of the dependency and not the class that implements that interface.
 ``` Java
 @Service(SimpleServiceAPI.class)
 class MyService implements SimpleServiceAPI {
