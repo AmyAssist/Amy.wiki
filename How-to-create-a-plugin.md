@@ -1,11 +1,16 @@
 # Basic Structure
 
 the basic structure of a plugin consists of two classes
-* a logic class
+* a service class
 * a speech class
 
-## Logic class
-the logic class is only used internally in your plugin.
+optional components
+* a rest class
+* (not jet) a console class
+
+## Service class
+the service class is not only used internally in your plugin it can be used by other plugins.
+its best practice to create a interface of the service.
 Take note of the possible Annotations needed for Dependency Injection. [Annotations Wiki Article](https://github.com/AmyAssist/Amy/wiki/Annotations)  
 A complete example can  be found [here](https://github.com/AmyAssist/Amy/tree/dev/plugins/example/src/main/java/de/unistuttgart/iaas/amyassist/amy/plugin/example)
 
