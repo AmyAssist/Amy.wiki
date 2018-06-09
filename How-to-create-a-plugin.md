@@ -1,12 +1,36 @@
-# Basic Structure
+A plugin is just a maven project compiled as a "fat jar", that means all external dependencies of the plugin must be contained in that jar.
+## Maven POM
+The basic pom of a plugin looks like this:
+    
+    <project xmlns="http://maven.apache.org/POM/4.0.0"
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+            <modelVersion>4.0.0</modelVersion>
+            <artifactId>amy-plugin-example</artifactId>
+            <name>insert name here</name>
+            <description>Description here</description>
+            <parent>
+                    <groupId>de.unistuttgart.iaas.amyassist</groupId>
+                    <artifactId>amy-plugin</artifactId>
+                    <version>0.2.0-Snapshot</version>
+                    <relativePath>../pom.xml</relativePath>
+            </parent>
+            <!-- Optional blocks like dependencies here -->
+    </project>
+    
+For the plugin to be part of the Amy project, modify the pom.xml in the top level directory of the project.  
+In the block `<modules>` add a line like `<module>pathto/plugin</module>`.
 
-the basic structure of a plugin consists of two classes
+## Basic Structure of the Code
+The basic structure of the code for a plugin is as follows:
 * a service class
 * a speech class
 
-optional components
+optional components:
 * a rest class
 * (not jet) a console class
+
+Due to restrictions in the plugin loader, currently all classes of a plugin must contain "amy" in their package name.
 
 ## Service class
 the service class is not only used internally in your plugin it can be used by other plugins.
