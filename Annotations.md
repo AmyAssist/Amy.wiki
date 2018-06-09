@@ -42,6 +42,8 @@ class MyService implements SimpleServiceAPI {
 }
 ```
 
+# Annotations used in the Speech Class of your Plugin
+
 ## `@Grammar`
 This annotation is used to tell the core how to activate your plugin via speech recognition.
 Use them above the corresponding methods.
