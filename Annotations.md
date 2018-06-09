@@ -62,7 +62,7 @@ The syntax is basically [jsgf](https://www.w3.org/TR/jsgf/) with special charact
 
 ### List of pre defined rules:
 (more to come)
-* `#` - a number from 0 to a million
+* `#` - a number from 0 to 99
 
 ### Usage hints
 * try to avoid too general keywords like ("turn on" or "activate")
