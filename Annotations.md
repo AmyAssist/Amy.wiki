@@ -2,7 +2,7 @@
 
 Dependency Injection manages and injects run-time dependencies like objects.
 To do this DI have to know which Services exists and the runtime dependencies they have.
-There are many way to provide this information, e. g. config files, naming conventions, api, Decorators/Annotations.
+There are many ways to provide this information, e. g. config files, naming conventions, api, Decorators/Annotations.
 We use Annotations because they are simple to use and visible in the code.
 
 ## `@Service`
