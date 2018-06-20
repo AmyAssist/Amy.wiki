@@ -1,3 +1,4 @@
+# Use the Logger
 You can use the DI to get a logger.
 It is important that you use the correct Logger `org.slf4j.Logger`.
 
@@ -25,3 +26,16 @@ public class MyClass {
 ```
 
 The [logger api](https://www.slf4j.org/api/org/slf4j/Logger.html) is very simple.
+## Log level
+The five logging levels used by Log are (in order):
+
+1. trace (the least serious)
+2. debug
+3. info
+4. warn
+5. error (the most serious)
+
+# Debugging
+To debug a problem you want more verbose output from amy.
+Therefor you can lower the logger log level in the `core/src/main/resources/logback.xml` root logger.
+You don't have to change any code, the logger prints all logged data higher or equal to the log level to the console.
