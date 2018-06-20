@@ -40,3 +40,7 @@ class MyService implements SimpleServiceAPI {
     }
 }
 ```
+
+## `@PostConstruct`
+The `@PostConstruct`-Annotation declares a method that should be executed to initialize the Service.
+The method is called after all dependencies are injected and before any other method is called.
