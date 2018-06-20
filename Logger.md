@@ -14,7 +14,7 @@ public class MyService {
 		this.logger.info("important info");
 ```
 
-If DI can't be used or the Class is not a Service use the LoggerFactory to get a logger for that class
+If DI can't be used or the Class is not a Service use the `LoggerFactory` to get a logger for that class.
 
 ```java
 import org.slf4j.Logger;
@@ -37,5 +37,5 @@ The five logging levels used by Log are (in order):
 
 # Debugging
 To debug a problem you want more verbose output from amy.
-Therefor you can lower the logger log level in the `core/src/main/resources/logback.xml` root logger.
+Therefore you can lower the logger log level in the `core/src/main/resources/logback.xml` root logger.
 You don't have to change any code, the logger prints all logged data higher or equal to the log level to the console.
