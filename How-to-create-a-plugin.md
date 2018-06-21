@@ -12,7 +12,7 @@ The basic pom of a plugin looks like this:
             <parent>
                     <groupId>de.unistuttgart.iaas.amyassist</groupId>
                     <artifactId>amy-plugin</artifactId>
-                    <version>0.2.0-Snapshot</version>
+                    <version>current amy version here</version>
                     <relativePath>../pom.xml</relativePath>
             </parent>
             <!-- Optional blocks like dependencies here -->
@@ -20,6 +20,14 @@ The basic pom of a plugin looks like this:
     
 For the plugin to be part of the Amy project, modify the pom.xml in the top level directory of the project.  
 In the block `<modules>` add a line like `<module>pathto/plugin</module>`.
+
+## Easy way
+The easiest way of creating a new plugin in this repository is to copy the example plugin folder, change the pom to fit the plugin name and description, and add it to the modules like statet above.
+
+Now you can import the project into eclipse.
+Then just remove the classes of the example plugin from within eclipse.
+
+Finally start implementing the new plugin.
 
 ## Basic Structure of the Code
 The basic structure of the code for a plugin is as follows:
