@@ -51,11 +51,11 @@ Use them above the corresponding methods.
 The syntax is basically [jsgf](https://www.w3.org/TR/jsgf/) with special characters for pre defined grammar rules. 
 
 ### Basics
-* `(word1|word2)` - word1 or word2 have to be used
+* `(word1|word2)` - word1 or word2 has to be used
 * `[word3]` - word3 is optional
 * `[word4|word5]` - word4 or word5 can be used, but are optional
 * `word6 (word7|word8)` - possible sentences: "word6 word7", "word6 word8"
-* `(word9)+` - word9 on ore more times("at least once")
+* `(word9)+` - word9 one or more times("at least once")
 * `(word10)*` - word 10 as often as wanted
 
 [jsgf](https://www.w3.org/TR/jsgf/) is capable of much more, but keep it simple. I am not sure if the speech recognition supports more advanced features (like kleene star etc)
