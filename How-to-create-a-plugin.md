@@ -27,6 +27,8 @@ The easiest way of creating a new plugin in this repository is to copy the examp
 Now you can import the project into eclipse.
 Then just remove the classes of the example plugin from within eclipse.
 
+Add the plugin to the list of plugins in `config/plugin.config.properties`.
+
 Finally start implementing the new plugin.
 
 ## Basic Structure of the Code
