@@ -44,23 +44,49 @@ class MyService implements SimpleServiceAPI {
 
 # Annotations used in the Speech Class of Plugins
 
-## `@Grammar`
-This annotation is used to tell the core how to activate your plugin via speech recognition.
+## The Amy Grammar Format used in `@Grammar`
+This annotation is used to tell the core how to activate your plugin via speech recognition or similar services.
 Use them above the corresponding methods.
 
-The syntax is basically [jsgf](https://www.w3.org/TR/jsgf/) with special characters for pre defined grammar rules. 
+The syntax is derived from [jsgf](https://www.w3.org/TR/jsgf/) with special characters for pre defined grammar rules and some limitations like no kleene star. 
 
 ### Basics
+The Amy Grammar Format consists of sentences, the main sentence is the string specified in the @Grammar Annotation.     Sentences are Strings containing any number of OR Groups, Optional Groups, Words and Rules in any order.    
+OR groups and optional groups may contain one or more sentences them selfs. This means recursion is possible.  
+For example: `@Grammar("test (test2 | test3 [test4|test5])")` is a valid grammar in AGF.   
+Where `test (test2 | test3 [test4|test5])` , `test2`, `test3 [test4|test5]`, `test4` and `test5` are sentences.  
+
+Longer AGF grammars will most likely be harder for the speech recognition to spot. Try to keep them light.  
+
+Internally AGF grammars are represented by tree structures.  
+These structures can be parsed in valid JSGF Grammars, which are used by the Speech Recognizer.  
+But they are also used to map any natural language input to the corresponding `@Grammar` Annotation.  
+More details can be found in the natlang package in core. _(not merged yet)_  
+
+The validity of AGF strings will be checked after loading the plugin. _(not merged yet)_  
+
+### **OR Groups**
+These groups may contain one or more sentences seperated by `|`. 
+#### Example:
 * `(word1|word2)` - word1 or word2 has to be used
-* `[word3]` - word3 is optional
-* `[word4|word5]` - word4 or word5 can be used, but are optional
 * `word6 (word7|word8)` - possible sentences: "word6 word7", "word6 word8"
-* `(word9)+` - word9 one or more times("at least once")
-* `(word10)*` - word 10 as often as wanted
 
-[jsgf](https://www.w3.org/TR/jsgf/) is capable of much more, but keep it simple. I am not sure if the speech recognition supports more advanced features (like kleene star etc)
+### **Optional Groups**
+Optional groups work just like OR groups, but they are not necessary in the input.  
+They may contain one or more sentences seperated by `|`
+#### Example:
+* `[word3]` - word3 is optional
+* `[word4|word5]` - word4 or word5 can be used
 
-### List of pre defined rules:
+### **Custom Rules**
+These rules are predefined to prevent every developer from using similar patterns. Like Numbers.
+Right now the only custom rule implemented are numbers ranging from 0 to 99.
+A number may not follow another number, without this limitation the speech recognition will have a hard time.
+
+#### Example:
+* `word9 # oh #` - word9 followed by a number followed by `oh` and then followed by another number
+
+### List of all predefined rules:
 (more to come)
 * `#` - a number from 0 to 99
 
@@ -68,7 +94,7 @@ The syntax is basically [jsgf](https://www.w3.org/TR/jsgf/) with special charact
 * try to avoid too general keywords like ("turn on" or "activate")
 * try to avoid too many words splitted by an "or" at the same time (word1|word2|word3|word4|..|...)
 
-### Examples
+### More Examples
 `@Grammar(weather (today|tomorrow) [at # [oh #] (AM|PM)])`
 
 (some) possible sentences corresponding to weather grammar: 
@@ -76,3 +102,7 @@ The syntax is basically [jsgf](https://www.w3.org/TR/jsgf/) with special charact
 * "weather tomorrow at 9 oh 29 AM"
 * "weather today"
 * etc
+
+### Possible Future Features
+* Custom rules might be able to be defined by plugins them selfs
+* Add Grammars during runtime
