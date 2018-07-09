@@ -34,7 +34,7 @@ Finally start implementing the new plugin.
 ## Basic Structure of the Code
 The basic structure of the code for a plugin is as follows:
 * a service class
-* a speech class
+* a natural language class
 
 optional components:
 * a rest class
@@ -48,10 +48,10 @@ its best practice to create a interface of the service.
 Take note of the possible Annotations needed for Dependency Injection. [Annotations Wiki Article](https://github.com/AmyAssist/Amy/wiki/Annotations)  
 A complete example can  be found [here](https://github.com/AmyAssist/Amy/tree/dev/plugins/example/src/main/java/de/unistuttgart/iaas/amyassist/amy/plugin/example)
 
-## Speech class
+## Natural language class
 
 This class is used by the core to extract the grammars needed to activate your plugin functionality.
-The grammars have to be above the corresponding method in the form shown [here ](https://github.com/AmyAssist/Amy/wiki/Annotations).  
+The grammars have to be above the corresponding method in the form shown [here](https://github.com/AmyAssist/Amy/wiki/Annotations).  
 Every method using the @Grammar annotation may be called by the core, thats why they have to be `public` and need to return a `String`. This String is the corresponding output (via speech or commandline) from Amy.   
   
 Example:  
