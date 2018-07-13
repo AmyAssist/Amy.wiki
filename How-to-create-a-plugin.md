@@ -22,7 +22,7 @@ For the plugin to be part of the Amy project, modify the pom.xml in the top leve
 In the block `<modules>` add a line like `<module>pathto/plugin</module>`.
 
 ## Easy way
-The easiest way of creating a new plugin in this repository is to copy the example plugin folder, change the pom to fit the plugin name and description, and add it to the modules like statet above.
+The easiest way of creating a new plugin in this repository is to copy the example plugin folder, change the pom to fit the plugin name and description, and add it to the modules like stated above.
 
 Now you can import the project into eclipse.
 Then just remove the classes of the example plugin from within eclipse.
@@ -38,13 +38,13 @@ The basic structure of the code for a plugin is as follows:
 
 optional components:
 * a rest class
-* (not jet) a console class
+* (not yet) a console class
 
 Due to restrictions in the plugin loader, currently all classes of a plugin must contain "amy" in their package name.
 
 ## Service class
 the service class is not only used internally in your plugin it can be used by other plugins.
-its best practice to create a interface of the service.
+It's best practice to create an interface of the service.
 Take note of the possible Annotations needed for Dependency Injection. [Annotations Wiki Article](https://github.com/AmyAssist/Amy/wiki/Annotations)  
 A complete example can  be found [here](https://github.com/AmyAssist/Amy/tree/dev/plugins/example/src/main/java/de/unistuttgart/iaas/amyassist/amy/plugin/example)
 
@@ -63,6 +63,6 @@ public String setAlarm(String[] param){
 ```
   
 Note that `String[] param` has to be used. It contains the input received via Speech or Commandline.   
-In this example param contains `{"timer", "at", "13", "oh", "23"}` if the user said something like `amy alarm set timer at 13 oh 23`. Where alarm is the keyword of the plugin.  
+In this example `param` contains `{"timer", "at", "13", "oh", "23"}` if the user said something like `amy alarm set timer at 13 oh 23`. Where alarm is the keyword of the plugin.  
 
 
