@@ -3,7 +3,7 @@ Welcome to the Amy wiki!
 Amy is a personal assistance system, which tries to use as few cloud services as necessary.
 
 The main audience of this wiki are developers, who want to contribute or just understand the code.
-If you are looking for instructions on how to install Amy look in our [README](https://github.com/AmyAssist/Amy/blob/dev/README.md)
+If you are looking for instructions on how to install Amy look in our [README](https://github.com/AmyAssist/Amy/blob/dev/README.md).
 
 Our code is based on some rough [architecture sketches](https://github.com/AmyAssist/Amy/wiki/Architecture).
 A short explanation of how we use issues can be found [here](https://github.com/AmyAssist/Amy/wiki/Issues).
