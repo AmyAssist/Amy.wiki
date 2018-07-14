@@ -9,7 +9,7 @@
 
 ## Plugins
  - Example / Hello World
- - Alarmclock
+ - [Alarmclock](https://github.com/AmyAssist/Amy/wiki/Alarm-Clock-Plugin)
  - Calendar
  - Email
  - Navigation
