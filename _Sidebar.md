@@ -1,9 +1,9 @@
 ## Framework
- - The [core](https://github.com/AmyAssist/Amy/wiki/Core)
- - The [dependency injection](https://github.com/AmyAssist/Amy/wiki/Dependency-Injection-(DI))
- - The http server
- - The rest resources of the framework
- - The main part of the [web app](https://github.com/AmyAssist/Amy-Web)
+ - [Core](https://github.com/AmyAssist/Amy/wiki/Core)
+ - [Dependency injection](https://github.com/AmyAssist/Amy/wiki/Dependency-Injection-(DI))
+ - Http server
+ - Test resources of the framework
+ - [Web app](https://github.com/AmyAssist/Amy-Web)
 
 ## Plugins
  - Example / Hello World
