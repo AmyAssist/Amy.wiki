@@ -7,7 +7,7 @@ The core contains a few major sub categories:
  - The natural language processing
  - The speech classes
    - Speech recognition
-   - Text to speech
+   - [Text to speech](https://github.com/AmyAssist/Amy/wiki/Text-To-Speech)
  - The persistence classes
    - Database connection
    - Registry
