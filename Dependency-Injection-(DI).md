@@ -4,6 +4,16 @@ To do this DI have to know which Services exists and the runtime dependencies th
 There are many ways to provide this information, e. g. config files, naming conventions, api, Decorators/Annotations.
 We use Annotations because they are simple to use and visible in the code.
 
+## What is a Service
+We are programming in Java and in Java everything is an object, so a Service is also an object.
+In Java objects have a types, so a Service have a type.
+To work with Services we need a something to specify Services, there are service descriptions for this.
+The relation between Service Description and Service is like the relation between interface and object.
+The Service Description describes what the Service can do, but not how.
+But why we don't use Java interfaces to des describe Services or objects?
+The Service Description extends the possibility of specifying the Service, not only with its type but with custom attributes.
+So there can be multiple Services with the same type but different Service Descriptions.
+
 ## `@Service`
 The `@Service`-Annotation is used to tell the DI that the annotated class should be managed.
 So other Services can have the Service as a dependency.
