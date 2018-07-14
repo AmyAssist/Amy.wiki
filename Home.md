@@ -2,5 +2,33 @@ Welcome to the Amy wiki!
 
 Amy is a personal assistance system, which tries to use as few cloud services as necessary.
 
-# Building
+Our code is based on some rough [architecture sketches](https://github.com/AmyAssist/Amy/wiki/Architecture).
+A short explanation of how we use issues can be found [here](https://github.com/AmyAssist/Amy/wiki/Issues).
+
+## Building
 Due to an [issue](https://github.com/eclipse-ee4j/jersey/issues/3767) with jersey, the project currently only builds with java 8.
+
+## The code
+
+Our project can be seperated in to major parts. The framework and the plugins.
+
+The framework mainly consist of these parts:
+ - The [core](https://github.com/AmyAssist/Amy/wiki/Core)
+ - The [dependency injection](https://github.com/AmyAssist/Amy/wiki/Dependency-Injection-(DI))
+ - The http server
+ - The rest resources of the framework
+ - The main part of the [web app](https://github.com/AmyAssist/Amy-Web)
+
+Then there are currently the following plugins:
+ - Example / Hello World
+ - Alarmclock
+ - Calendar
+ - Email
+ - Navigation
+ - Spotify
+ - Systemtime
+ - Weather
+
+## How To's
+ - [How to create a plugin](https://github.com/AmyAssist/Amy/wiki/How-to-create-a-plugin)
+ - [How to test](https://github.com/AmyAssist/Amy/wiki/How-to-Test)
