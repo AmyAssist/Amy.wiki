@@ -1,3 +1,5 @@
+## [Home](https://github.com/AmyAssist/Amy/wiki)
+
 ## Framework
  - [Core](https://github.com/AmyAssist/Amy/wiki/Core)
  - [Dependency injection](https://github.com/AmyAssist/Amy/wiki/Dependency-Injection-(DI))
