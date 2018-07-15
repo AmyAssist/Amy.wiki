@@ -11,6 +11,11 @@ A short explanation of how we use issues can be found [here](https://github.com/
 ## Building
 Due to an [issue](https://github.com/eclipse-ee4j/jersey/issues/3767) with jersey, the project currently only builds with java 8.
 
+### IDE
+We are using Eclipse to develop Amy.
+In git the required eclipse config are present, for Eclipse Oxygen and Eclipse Photon.
+IntelliJ can also be used, by importing the project as eclipse project.
+
 ## The code
 
 Our project can be seperated in to major parts. The framework and the plugins.
