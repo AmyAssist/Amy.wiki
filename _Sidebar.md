@@ -10,7 +10,7 @@
 ## Plugins
  - Example / Hello World
  - [Alarmclock](https://github.com/AmyAssist/Amy/wiki/Alarm-Clock-Plugin)
- - Calendar
+ - [Calendar] (https://github.com/AmyAssist/Amy/wiki/Calendar-Plugin)
  - Email
  - Navigation
  - Spotify
