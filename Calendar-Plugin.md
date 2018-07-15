@@ -12,7 +12,8 @@ The following segments will explain the various features the plugin provides. Th
 Also, the commands will not have the speech keywords at front, as they are mandatory for every command.
 
 ### Calendar events today and tomorrow
-The command for Amy to get your calendar events today or tomorrow is `events (today|tomorrow)`.
+The command for Amy to get your calendar events today or tomorrow is  
+`events (today|tomorrow)`.
 You will get the events listed in chronological order with their start time.
 
 ### Next calendar events
