@@ -11,7 +11,7 @@
  - Example / Hello World
  - [Alarmclock](https://github.com/AmyAssist/Amy/wiki/Alarm-Clock-Plugin)
  - [Calendar](https://github.com/AmyAssist/Amy/wiki/Calendar-Plugin)
- - Email
+ - [Email](https://github.com/AmyAssist/Amy/wiki/Email-Plugin)
  - Navigation
  - Spotify
  - Systemtime
