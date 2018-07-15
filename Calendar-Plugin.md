@@ -16,4 +16,5 @@ The command for Amy to get your calendar events today or tomorrow is `events (to
 You will get the events listed in chronological order with their start time.
 
 ### Next calendar events
-The command for Amy to get your next `#`events, where `#` stands for any desired number between 1 and 99 is `get next # event[s]`. Of course the `#` is optional and Amy also understands `get next event`, which leads to Amy reading out your next event.
+The command for Amy to get your next `#`events, where `#` stands for any desired number between 1 and 99 is `get next # event[s]`. Of course the `#` is optional and Amy also understands `get next event`, which leads to Amy reading out your next event.  
+The events are listed in chronological order with the additional information of date, start and end time.
