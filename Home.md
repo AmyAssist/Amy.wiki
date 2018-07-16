@@ -34,7 +34,7 @@ Then there are currently the following plugins:
  - [Email](https://github.com/AmyAssist/Amy/wiki/Email-Plugin)
  - Navigation
  - Spotify
- - Systemtime
+ - [Systemtime](https://github.com/AmyAssist/Amy/wiki/Systemtime-Plugin)
  - Weather
 
 ## How To's
