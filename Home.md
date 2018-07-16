@@ -30,7 +30,7 @@ The framework mainly consist of these parts:
 Then there are currently the following plugins:
  - Example / Hello World
  - Alarmclock
- - Calendar
+ - [Calendar](https://github.com/AmyAssist/Amy/wiki/Calendar-Plugin)
  - Email
  - Navigation
  - Spotify
