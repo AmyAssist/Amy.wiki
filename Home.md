@@ -35,7 +35,7 @@ Then there are currently the following plugins:
  - Navigation
  - Spotify
  - [Systemtime](https://github.com/AmyAssist/Amy/wiki/Systemtime-Plugin)
- - Weather
+ - [Weather](https://github.com/AmyAssist/Amy/wiki/Weather-Plugin)
 
 ## How To's
  - [How to create a plugin](https://github.com/AmyAssist/Amy/wiki/How-to-create-a-plugin)
