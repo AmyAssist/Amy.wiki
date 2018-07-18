@@ -4,12 +4,11 @@ This plugin makes it possible to set, delete, activate, deactivate and edit alar
   
 Timers and alarms created are stored in the core storage. Our goal is to store them persistently but that is yet to come.  
 
-The associated plugin speech keywords are `alarm` and `alarm clock`. This means that either one of these phrases have to precede a speech command to make it work.  
 
 ## Plugin features
 The following segments will explain the various features the plugin provides.
 The commands presented will have jsgf form as there are sometimes too many possible alternatives for one command to list them entirely. You can read all about the jsgf form we use [here](https://github.com/AmyAssist/Amy/wiki/Annotations) at the paragraph `@Grammar`   
-Also, the commands will not have the speech keywords at front, as they are mandatory for every command.
+
 ### Creating alarms and timers 
 The command for creating an alarm is `(set|create) alarm (at|for) # oh #`  
 The first `#` stands for the hour of the alarm, ranging from 0 to 23, there is no am or pm.  
