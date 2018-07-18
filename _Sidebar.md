@@ -4,6 +4,7 @@
  - [Core](https://github.com/AmyAssist/Amy/wiki/Core)
  - [Dependency injection](https://github.com/AmyAssist/Amy/wiki/Dependency-Injection-(DI))
  - Http server
+ - [Annotations](https://github.com/AmyAssist/Amy/wiki/Annotations)
  - Test resources of the framework
  - [Web app](https://github.com/AmyAssist/Amy-Web)
 
