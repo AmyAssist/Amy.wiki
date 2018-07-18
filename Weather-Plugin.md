@@ -6,17 +6,17 @@ This feature is also available in our [web app](https://github.com/AmyAssist/Amy
 ## Plugin features
 The following segments will explain the various features the plugin provides. The commands presented will have jsgf form as there are sometimes too many possible alternatives for one command to list them entirely. You can read all about the jsgf form we use [here](https://github.com/AmyAssist/Amy/wiki/Annotations) at the paragraph `@Grammar`.
 ### Weather today
-The command for Amy to get your weather report for today is `today`.  
+The command for Amy to get your weather report for today is `weather today`.  
 The informations given include the temperature maximum and minimum as well as the probability and sort of precipitation. On top of that it shows you the time of the sunrise and the sunset. 
 
 ### Weather tomorrow
-The command for Amy to get your weather report for today is `tomorrow`.  
+The command for Amy to get your weather report for today is `weather tomorrow`.  
 The informations given include the temperature maximum and minimum as well as the probability and sort of precipitation. On top of that it shows you the time of the sunrise and the sunset. 
 
 ### Weather weekend
-The command for Amy to get your weather report for the following weekend is `weekend`.  
+The command for Amy to get your weather report for the following weekend is `weather weekend`.  
 The informations given include the temperature maximum and minimum as well as the probability and sort of precipitation. On top of that it shows you the time of the sunrise and the sunset for saturday and sunday.
 
 ### Weather week
-The command for Amy to get your weather report for the following week is `week`.  
+The command for Amy to get your weather report for the following week is `weather week`.  
 The informations given include the most important weather data for the next seven days.  
