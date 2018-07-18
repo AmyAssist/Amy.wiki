@@ -1,15 +1,13 @@
 # Plugin info
 This plugin provides some functions of a calendar.
-The existing functionalities make it possible to get your existing events today or tomorrow. It is also possible to get your next `#`events, where `#` stands for any desired number between 1 and 99.  
-The associated plugin speech keyword for this plugin is `calendar`. This means that this keyword has to precede a speech command to make it work.  
+The existing functionalities make it possible to get your existing events today or tomorrow. It is also possible to get your next `#`events, where `#` stands for any desired number between 1 and 99.   
 The given informations to your events include the title of the event, the start date and time as well as the end time or alternatively the information, that the event lasts the whole day.  
 Ths only works if you connencted your Google account with Amy and only for the events, which are stored in your Google Calendar.
 
 In the future it should be possible to create new events in the calendar by using our [Web app](https://github.com/AmyAssist/Amy-Web).
 
 ## Plugin features
-The following segments will explain the various features the plugin provides. The commands presented will have jsgf form as there are sometimes too many possible alternatives for one command to list them entirely. You can read all about the jsgf form we use [here](https://github.com/AmyAssist/Amy/wiki/Annotations) at the paragraph `@Grammar`.  
-Also, the commands will not have the speech keywords at front, as they are mandatory for every command.
+The following segments will explain the various features the plugin provides. The commands presented will have jsgf form as there are sometimes too many possible alternatives for one command to list them entirely. You can read all about the jsgf form we use [here](https://github.com/AmyAssist/Amy/wiki/Annotations) at the paragraph `@Grammar`.
 
 ### Calendar events today and tomorrow
 The command for Amy to get your calendar events today or tomorrow is  
