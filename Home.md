@@ -9,7 +9,7 @@ Our code is based on some rough [architecture sketches](https://github.com/AmyAs
 A short explanation of how we use issues can be found [here](https://github.com/AmyAssist/Amy/wiki/Issues).
 
 ## Building
-Due to an [issue](https://github.com/eclipse-ee4j/jersey/issues/3767) with jersey, the project currently only builds with java 8.
+Due to an [issue](https://github.com/eclipse-ee4j/jersey/issues/3767) with jersey and an [issue](https://github.com/marytts/marytts/issues/783) with MaryTTS, the project currently only builds with java 8.
 
 ### IDE
 We are using Eclipse to develop Amy.
