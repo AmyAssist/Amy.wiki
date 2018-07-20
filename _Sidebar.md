@@ -9,7 +9,7 @@
  - [Web app](https://github.com/AmyAssist/Amy-Web)
 
 ## Plugins
- - [Example / Hello World](https://github.com/AmyAssist/Amy/wiki/Example---Hello-World-Plugin)
+ - [Example and Hello World](https://github.com/AmyAssist/Amy/wiki/Example-and-Hello-World-Plugin)
  - [Alarmclock](https://github.com/AmyAssist/Amy/wiki/Alarm-Clock-Plugin)
  - [Calendar](https://github.com/AmyAssist/Amy/wiki/Calendar-Plugin)
  - [Email](https://github.com/AmyAssist/Amy/wiki/Email-Plugin)
