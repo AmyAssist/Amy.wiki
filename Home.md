@@ -33,7 +33,7 @@ Then there are currently the following plugins:
  - [Calendar](https://github.com/AmyAssist/Amy/wiki/Calendar-Plugin)
  - [Email](https://github.com/AmyAssist/Amy/wiki/Email-Plugin)
  - Navigation
- - Spotify
+ - [Spotify](https://github.com/AmyAssist/Amy/wiki/Spotify-Plugin)
  - [Systemtime](https://github.com/AmyAssist/Amy/wiki/Systemtime-Plugin)
  - [Weather](https://github.com/AmyAssist/Amy/wiki/Weather-Plugin)
 
