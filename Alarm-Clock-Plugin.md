@@ -10,11 +10,17 @@ The following segments will explain the various features the plugin provides.
 The commands presented will have jsgf form as there are sometimes too many possible alternatives for one command to list them entirely. You can read all about the jsgf form we use [here](https://github.com/AmyAssist/Amy/wiki/Annotations) at the paragraph `@Grammar`   
 
 ### Creating alarms and timers 
-The command for creating an alarm is `(set|create) alarm (at|for) # oh #`  
-The first `#` stands for the hour of the alarm, ranging from 0 to 23, there is no am or pm.  
+There are multiple working speech commands to create an alarm.  
+The first possible speech command for creating an alarm is `(set|create)  alarm (at|for|on) (#|quarter|half) (past|to) # [am|pm]`.  
+The `#` have to be replaced with your desired numbers. This is a very intuitive way to create an alarm, close to the natural English language.
+
+
+The second possible speech command for creating an alarm is `(set|create) alarm (at|for|on) # oh # [am|pm]`.  
+The first `#` stands for the hour of the alarm, ranging from 0 to 23. It is also possible to only use the numbers from 0 to 12 with the addition of am or pm.  
 The second `#` stands for the minute of the alarm, ranging from 0 to 60.  
 The alarm will ring at the given hour, the given minute and 0 seconds of the next occurence of the set time of day. 
-   
+
+ 
 The command for creating a timer is `(set|create) timer (for|on) [# (hour|hours)] [# (minute|minutes)] [# (second|seconds)]`
 The `#` in the command stands for the amount of its corresponding unit of time.  
 Any possible combination of hours, minutes and seconds will work.  
