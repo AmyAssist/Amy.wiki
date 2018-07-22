@@ -13,7 +13,7 @@
  - [Alarmclock](https://github.com/AmyAssist/Amy/wiki/Alarm-Clock-Plugin)
  - [Calendar](https://github.com/AmyAssist/Amy/wiki/Calendar-Plugin)
  - [Email](https://github.com/AmyAssist/Amy/wiki/Email-Plugin)
- - Navigation
+ - [Navigation](https://github.com/AmyAssist/Amy/wiki/Navigation-Plugin)
  - [Spotify](https://github.com/AmyAssist/Amy/wiki/Spotify-Plugin)
  - [Systemtime](https://github.com/AmyAssist/Amy/wiki/Systemtime-Plugin)
  - [Weather](https://github.com/AmyAssist/Amy/wiki/Weather-Plugin)
