@@ -10,16 +10,15 @@ The following segments will explain the various features the plugin provides. Th
 
 ### Connect your Spotify account
 You have to connect your Spotify account once before you are able to use this feature. This works best in our [Web app](https://github.com/AmyAssist/Amy-Web). There you have to enter your ClientID and the ClientSecret to genereate your authentication link. Follow the steps to login to your account and enter the Acces Token afterwards.  
-Parts of the connection to your Spotify account are also possible with the speech command `create login link`.
 
 ### Player features
 Here are all possible speech commands listed for the Spotify music player.  
-* `[music|spotify] play [music]` This command starts to play music. Spotify has to be opened on one of your devices.
-* `pause` This command pauses the playing music.
-* `resume` This command resumes the paused music.
-* `skip` This command skips your actual track and continues with the next track.
-* `back` This command gets you back to your previous track and plays it again.
-* `volume (mute|max|up|down)` This command lets you control the volume of the Spotify player. This volume control influences only the Spotify player volume and works independently from your device volume.
+* `(music|spotify) play [music]` This command starts to play music. Spotify has to be opened on one of your devices.
+* `pause the music` This command pauses the playing music.
+* `resume the music ` This command resumes the paused music.
+* `skip a track` This command skips your actual track and continues with the next track.
+* `go back a track` This command gets you back to your previous track and plays it again.
+* `set music volume (mute|max|up|down)` This command lets you control the volume of the Spotify player. This volume control influences only the Spotify player volume and works independently from your device volume.
 
 ### Playlists
 Amy can play all your personal playlists and the featured playlists provided by Spotify.  
