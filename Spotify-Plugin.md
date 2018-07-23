@@ -1,7 +1,7 @@
 # Plugin info
-This plugin provides the most important functions to use Spotify. The existing functionalities make it possible to play your own playlists, the featured playlists and change between your connected devices.  
-Of course the most important music player features like play, pause, resume, skip, back and a volume control are also implemented.  
-To setup the connection to your Spotify account you have to create the login link first.
+This plugin provides the most important functions to use Spotify. The existing functionalities make it possible to play your own [playlists](https://github.com/AmyAssist/Amy/wiki/Spotify-Plugin#playlists), the featured [playlists](https://github.com/AmyAssist/Amy/wiki/Spotify-Plugin#playlists) and change between your [connected devices](https://github.com/AmyAssist/Amy/wiki/Spotify-Plugin#device-control).  
+Of course the most important [music player features](https://github.com/AmyAssist/Amy/wiki/Spotify-Plugin#player-features) like play, pause, resume, skip, back and a volume control are also implemented.  
+To [setup the connection](https://github.com/AmyAssist/Amy/wiki/Spotify-Plugin#connect-your-spotify-account) to your Spotify account you have to create the login link first.
 
 All these features are also available in our [Web app](https://github.com/AmyAssist/Amy-Web).
 
