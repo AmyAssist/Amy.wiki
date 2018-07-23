@@ -1,7 +1,7 @@
 # Plugin info
-This plugin provides all necessary functionalities to acces your emails. The existing functionalities make it possible to ask Amy if you have new emails, how many of them and read out the subjects of the most recent emails.  
-Another useful feature is, that after saving your contacts to the registry, Amy can distinguish between important and unimportant contacts. So it is possible to show only emails from important contacts.   
-You can also send an example email but this feature is still in progress and will be fully available in the future.
+This plugin provides all necessary functionalities to acces your emails. The existing functionalities make it possible to ask Amy if you have [new emails](https://github.com/AmyAssist/Amy/wiki/Email-Plugin#new-messages), [how many](https://github.com/AmyAssist/Amy/wiki/Email-Plugin#number-of-new-emails) of them and [read out the subjects](https://github.com/AmyAssist/Amy/wiki/Email-Plugin#read-most-recent-emails) of the most recent emails.  
+Another useful feature is, that after saving your contacts to the registry, Amy can distinguish between important and unimportant contacts. So it is possible to show only [emails from important contacts](https://github.com/AmyAssist/Amy/wiki/Email-Plugin#read-most-recent-important-emails).   
+You can also [send](https://github.com/AmyAssist/Amy/wiki/Email-Plugin#send-an-email) an example email but this feature is still in progress and will be fully available in the future.
 
 ## Plugin features
 The following segments will explain the various features the plugin provides. The commands presented will have jsgf form as there are sometimes too many possible alternatives for one command to list them entirely. You can read all about the jsgf form we use [here](https://github.com/AmyAssist/Amy/wiki/Annotations) at the paragraph `@Grammar`.
