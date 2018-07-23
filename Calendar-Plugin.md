@@ -1,6 +1,6 @@
 # Plugin info
 This plugin provides some functions of a calendar.
-The existing functionalities make it possible to get your existing events today or tomorrow. It is also possible to get your next `#`events, where `#` stands for any desired number between 1 and 99.   
+The existing functionalities make it possible to get your existing events [today](https://github.com/AmyAssist/Amy/wiki/Calendar-Plugin#calendar-events-today-and-tomorrow) or [tomorrow](https://github.com/AmyAssist/Amy/wiki/Calendar-Plugin#calendar-events-today-and-tomorrow). It is also possible to get your [next](https://github.com/AmyAssist/Amy/wiki/Calendar-Plugin#next-calendar-events) `#`events, where `#` stands for any desired number between 1 and 99.   
 The given informations to your events include the title of the event, the start date and time as well as the end time or alternatively the information, that the event lasts the whole day.  
 Ths only works if you connencted your Google account with Amy and only for the events, which are stored in your Google Calendar.
 
