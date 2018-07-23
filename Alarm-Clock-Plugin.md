@@ -1,6 +1,6 @@
 ## Plugin info
 The [Alarm Clock plugin](https://github.com/AmyAssist/Amy/tree/dev/plugins/alarmclock) provides an alarm and timer functionality.  
-This plugin makes it possible to set, delete, activate, deactivate and edit alarms and timers.  
+This plugin makes it possible to [set](https://github.com/AmyAssist/Amy/wiki/Alarm-Clock-Plugin#creating-alarms-and-timers), [delete](https://github.com/AmyAssist/Amy/wiki/Alarm-Clock-Plugin#deleting-alarms-and-timers), [activate](https://github.com/AmyAssist/Amy/wiki/Alarm-Clock-Plugin#activate-and-deactivate-alarms-and-timers), [deactivate](https://github.com/AmyAssist/Amy/wiki/Alarm-Clock-Plugin#activate-and-deactivate-alarms-and-timers) and [edit](https://github.com/AmyAssist/Amy/wiki/Alarm-Clock-Plugin#edit-alarms) alarms and timers.  
   
 Timers and alarms created are stored in the core storage. Our goal is to store them persistently but that is yet to come.  
 
