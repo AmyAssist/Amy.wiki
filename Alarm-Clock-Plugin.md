@@ -11,16 +11,21 @@ The commands presented will have jsgf form as there are sometimes too many possi
 
 ### Creating alarms and timers 
 There are multiple working speech commands to create an alarm.  
-The first possible speech command for creating an alarm is `(set|create)  alarm (at|for|on) (#|quarter|half) (past|to) # [am|pm]`.  
+
+#### 1: `(set|create) alarm (at|for|on) (#|quarter|half) (past|to) # [am|pm]` 
 The `#` have to be replaced with your desired numbers. This is a very intuitive way to create an alarm, close to the natural English language.
 
-
-The second possible speech command for creating an alarm is `(set|create) alarm (at|for|on) # oh # [am|pm]`.  
-The first `#` stands for the hour of the alarm, ranging from 0 to 23. It is also possible to only use the numbers from 0 to 12 with the addition of am or pm.  
+#### 2: `(set|create) alarm (at|for|on) # oh # [am|pm]`  
+The first `#` represents the hour of the alarm, ranging from 0 to 23. It is also possible to only use the numbers from 0 to 12 with the addition of am or pm.  
 The second `#` stands for the minute of the alarm, ranging from 0 to 60.  
-The alarm will ring at the given hour, the given minute and 0 seconds of the next occurence of the set time of day. 
+The alarm will ring at the given hour, the given minute and 0 seconds of the next occurence of the set time of day.
 
- 
+#### 3: `(set|create) alarm (at|for|on) # oh clock [am|pm]`
+Use this command if you want to set your alarm on a specific hour but not a minute.  
+The `#` represents the hour of the alarm. The minute will default to `0`
+
+
+#### Creating a timer
 The command for creating a timer is `(set|create) timer (for|on) [# (hour|hours)] [# (minute|minutes)] [# (second|seconds)]`
 The `#` in the command stands for the amount of its corresponding unit of time.  
 Any possible combination of hours, minutes and seconds will work.  
