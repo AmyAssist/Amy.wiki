@@ -33,8 +33,8 @@ If you wish to delete all alarms/timers, use the command `reset (alarms|timers)`
 
 ### Activate and deactivate alarms and timers
 When setting an alarm or timer, it is initially activated and will ring at the given time or after the specified delay.  
-To deactivate an alarm or timer, use `deactivate (alarm|timer) #`, the hashtag representing the id of the alarm/timer. This command will deactivate the timer so it will not go off, but it will still be present in the storage ready to be activated again.  
-Regarding the activation of alarms and timers, we came to the conclusion that activating timers back again is rather impractical so it is only possible to reactivate alarms with the command `activate alarm #`, the `#` referring to the corresponding alarm id.
+To deactivate an alarm or timer, use `deactivate (alarm|timer) #`, the hashtag representing the id of the alarm/timer. This command will deactivate **and delete** the timer from the storage so it will not go off.  
+Regarding the activation of alarms, use the command `activate alarm #`, the `#` referring to the corresponding alarm id.
 
 ### Output of alarms and timers
 If you wish to get details of your set alarms and timers, use the command `get (alarm|timer) #`, where the hashtag is representing the alarm/timer id 
