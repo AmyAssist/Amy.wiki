@@ -14,6 +14,12 @@ But why we don't use Java interfaces to des describe Services or objects?
 The Service Description extends the possibility of specifying the Service, not only with its type but with custom attributes.
 So there can be multiple Services with the same type but different Service Descriptions.
 
+## Rules
+Don't create a Service with the `new` keyword or other mechanism to create new objects from a class.
+Always use the Dependency Injection to create/get a service.
+
+As a Service you MUST NOT pass your own (`this`) or any other service reference.
+
 ## `@Service`
 The `@Service`-Annotation is used to tell the DI that the annotated class should be managed.
 So other Services can have the Service as a dependency.
