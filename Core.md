@@ -6,6 +6,7 @@ The core uses the plugin loader to load the plugins. In that process it also ana
 The core contains a few major sub categories:
  - The plugin manager
  - The natural language processing
+ - The [audio system](https://github.com/AmyAssist/Amy/wiki/AudioSystem)
  - The speech classes
    - Speech recognition
    - [Text to speech](https://github.com/AmyAssist/Amy/wiki/Text-To-Speech)
