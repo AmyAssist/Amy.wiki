@@ -10,7 +10,7 @@ In this mode both `plugins` and `pluginDir` are used. `plugins` is a comma seper
 The plugin manager looks in the folder `<pluginDir>/<pluginName>` for every Plugin in `plugins` and then loads the jar located in the target folder of that plugin.
 
 ### docker
-In this mode only `pluginDir` is used. The plugin manager load all jars that are directly in the plugin directory.
+In this mode only `pluginDir` is used. The plugin manager loads all jars that are directly in the plugin directory.
 
 ### manual 
 In this mode only `plugins` is used. Here `plugins` is a comma seperated list of paths to jars.
