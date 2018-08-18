@@ -2,6 +2,7 @@
 
 ## Framework
  - [Core](https://github.com/AmyAssist/Amy/wiki/Core)
+ - [Architecture](https://github.com/AmyAssist/Amy/wiki/Architecture)
  - [Dependency injection](https://github.com/AmyAssist/Amy/wiki/Dependency-Injection-(DI))
  - [Http server](https://github.com/AmyAssist/Amy/wiki/HTTP-Server)
  - [Annotations](https://github.com/AmyAssist/Amy/wiki/Annotations)
