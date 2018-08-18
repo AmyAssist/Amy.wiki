@@ -24,6 +24,7 @@ The framework mainly consist of these parts:
  - The [core](https://github.com/AmyAssist/Amy/wiki/Core)
  - The [dependency injection](https://github.com/AmyAssist/Amy/wiki/Dependency-Injection-(DI))
  - The http server
+ - The message hub
  - The rest resources of the framework
  - The main part of the [web app](https://github.com/AmyAssist/Amy-Web)
 
