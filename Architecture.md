@@ -7,8 +7,12 @@ The communication between all Nodes is done with MQTT.
 ![Hardware Diagram](https://raw.githubusercontent.com/wiki/AmyAssist/Amy/AmyHardwareDiagram.png)
 
 # Software
+![Logical architecture Diagram](https://raw.githubusercontent.com/wiki/AmyAssist/Amy/architecture.png)
+
 ## Components
 ![Component Diagram](https://raw.githubusercontent.com/wiki/AmyAssist/Amy/AmyArchitecture.png)
+
+![Logical architecture Diagram of the JAX-RS integration](https://raw.githubusercontent.com/wiki/AmyAssist/Amy/Example-JAX-RS-Resources.png)
 
 ## Classes
 Detailed information about the classes can be found in the JavaDoc.
