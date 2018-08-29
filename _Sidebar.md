@@ -6,6 +6,7 @@
  - [Dependency injection](https://github.com/AmyAssist/Amy/wiki/Dependency-Injection-(DI))
  - [Http server](https://github.com/AmyAssist/Amy/wiki/HTTP-Server)
  - [Annotations](https://github.com/AmyAssist/Amy/wiki/Annotations)
+ - [Message Hub](https://github.com/AmyAssist/Amy/wiki/Communication-via-Message-Hub)
  - Rest resources of the framework
  - [Web app](https://github.com/AmyAssist/Amy-Web)
 
