@@ -1,4 +1,4 @@
-The message hub in core is a programatic API to publish and subscribe to topics using [MQTT](https://mqtt.org/). 
+The message hub in the framework is a programatic API to publish and subscribe to topics using [MQTT](https://mqtt.org/). 
 
 Take a look at the [MQTT Standard](https://mqtt.org/tag/standard) to get an overview of topics, QoS etc. If your not familiar with it already. 
 
