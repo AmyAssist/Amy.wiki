@@ -23,8 +23,8 @@ Our project can be seperated in to major parts. The framework and the plugins.
 The framework mainly consist of these parts:
  - The [core](https://github.com/AmyAssist/Amy/wiki/Core)
  - The [dependency injection](https://github.com/AmyAssist/Amy/wiki/Dependency-Injection-(DI))
- - The http server
- - The message hub
+ - The [http server](https://github.com/AmyAssist/Amy/wiki/HTTP-Server)
+ - The [message hub](https://github.com/AmyAssist/Amy/wiki/MessageHub)
  - The rest resources of the framework
  - The main part of the [web app](https://github.com/AmyAssist/Amy-Web)
 
