@@ -1,4 +1,3 @@
-# MessageHub
 The message hub is a way to communicate between multiple instances of Amy or even between multiple parts of one instance.
 
 Currently the backend for this is MQTT, so for running Amy you need to have a MQTT Broker on your System.
@@ -34,3 +33,35 @@ tba
 tba
 ### `info` 
 tba
+
+# MessageHub
+The MessageHub is a programatic API to publish and subsribe to topics.
+
+# Message Receiver
+
+Example of a MessageReceiver that can be implemented by plugins.
+The Subscription is active after loading a plugin.
+MessageReceiver can use Services form the DI, so it can use the MessageHub to publish new messages.
+
+```
+@MessageReceiver
+public class Example {
+
+	@Subscription("smarthome/+/+/music/play")
+	public void playMusic(String message, String topic) {
+		...
+		if (room.equals("all")) {
+		...
+		} else {
+		...
+	}
+	
+	@Subscription("user/+/mails")
+	public void notification(String message, String topic) {
+	
+	...
+	}
+
+}
+
+```
