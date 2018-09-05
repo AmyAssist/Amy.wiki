@@ -9,6 +9,7 @@
  - [Message Hub](https://github.com/AmyAssist/Amy/wiki/Message-Hub)
  - Rest resources of the framework
  - [Web app](https://github.com/AmyAssist/Amy-Web)
+ - [Dialog system](https://github.com/AmyAssist/Amy/wiki/Dialog-system)
 
 ## Plugins
  - [Example and Hello World](https://github.com/AmyAssist/Amy/wiki/Example-and-Hello-World-Plugin)
