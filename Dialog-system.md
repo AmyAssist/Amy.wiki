@@ -1,7 +1,7 @@
 # General things 
 
 ## Predefined Entities
-The dialogue system provide a set of predefined entities that kann used for the grammar xml. Do not use the predefined entities in a intent or prompt grammar directly. The best practice is to create a own entity and put the predefined entity in the grammar from the entity.
+The dialog system provide a set of predefined entities that kann used for the grammar xml. Do not use the predefined entities in a intent or prompt grammar directly. The best practice is to create a own entity and put the predefined entity in the grammar from the entity.
 Example:
 ```
 <EntityTemplate id="number" required="true">
