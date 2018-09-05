@@ -27,6 +27,7 @@ The framework mainly consist of these parts:
  - The [message hub](https://github.com/AmyAssist/Amy/wiki/Message-Hub)
  - The rest resources of the framework
  - The main part of the [web app](https://github.com/AmyAssist/Amy-Web)
+ - The [dialog system](https://github.com/AmyAssist/Amy/wiki/Dialog-system)
 
 Then there are currently the following plugins:
  - [Example and Hello World](https://github.com/AmyAssist/Amy/wiki/Example-and-Hello-World-Plugin)
