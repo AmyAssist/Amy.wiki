@@ -4,7 +4,25 @@ This article is work in progress
 
 ## XML file
 
+### Basics
+The xml file consists of serveral section. 
+A intent is ...  
+A intent consists of:
+* a reference to the method that should be called at the end of the intent. (required)
+* a grammar to match the possible commands. For grammar format see below. (required)
+* zero or more entity templates. the content of a entity template can accessed in the referenced method from the intent. you can use a predefined entity template (see below) in your entity template. a entity template consists of: 
+  * a entity template id. this is the id to find the entity in the referenced method. (required)
+  * a attribute if entity template is required. if false the entity does not need to be filled and no prompt can't be called. If true the entity must filled do complete the intent. A prompt is necessary if the entity is in a optional-group. (required)
+  * a prompt. the prompt is called if a required entity is not filled. It delivers a query and wait for a new input. a prompt consists of:
+    * a grammar to match the input. (required)
+    * a query text to output in some way. (required)
+
+
+
 ## @Intent annotation
+
+
+## @EntityProvider annotation
 
 ## Grammar Format
 The syntax is derived from [jsgf](https://www.w3.org/TR/jsgf/) with special characters for pre defined grammar rules and some limitations like no kleene star. 
@@ -36,18 +54,14 @@ They may contain one or more sentences seperated by `|`
 * `[word3]` - word3 is optional
 * `[word4|word5]` - word4 or word5 can be used
 
-### **Custom Rules**
-These rules are predefined to prevent every developer from using similar patterns. Like Numbers.
-Right now the only custom rule implemented are numbers ranging from 0 to 99.
-A number may not follow another number, without this limitation the speech recognition will have a hard time.
+### **Wildcard**
+at the end of a grammar or alone in a prompt grammar can placed a wildcard with `*`
 
-### List of all predefined rules:
-(more to come)
-* `#` - a number from 0 to 99
+#### Example:
+* `play *`
 
 ### Usage hints
 * try to avoid too general keywords like ("turn on" or "activate")
-* try to avoid too many words splitted by an "or" at the same time (word1|word2|word3|word4|..|...)
 
 ### More Examples
 
