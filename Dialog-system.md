@@ -76,6 +76,9 @@ at the end of a grammar or alone in a prompt grammar can placed a wildcard with 
 ### **Special wildcard with a maximum length of 5**
 this wildcard may not be used at the end of a grammer. It's necessary that is a word after this wildcard. The symbol for this is `+`
 
+#### Example:
+* `from + to + at`
+
 ### Usage hints
 * try to avoid too general keywords like ("turn on" or "activate")
 
