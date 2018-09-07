@@ -2,10 +2,12 @@ This article is work in progress
 
 # General things 
 
-## XML file
+## XML files
 
-### Basics
-The xml file consists of serveral section. 
+### Main XML file
+this file must be in this folder: `src\main\resources` of the plugin and has the following name schema: NAMEOFTHESPEECHFILE.aim.xml.
+The name is arbitrary. A plugin can have more than one aim.xml file
+The main speech xml file consists of serveral section. 
 A intent is ...  
 A intent consists of:
 * a reference to the method that should be called at the end of the intent. (required)
@@ -18,7 +20,17 @@ A intent consists of:
     * a grammar to match the input. This is a seperate grammar object and has no relation to intent grammar. (required)
     * a query text to output in some way. (required)
 
+A full example [you can see here](https://github.com/AmyAssist/Amy/wiki/Example-for-a-dialog-xml-with-usage-in-Java) 
 
+### natlangMeta XML
+this file must be in this folder: `src\main\resources\META-INF` of the plugin and has the following name schema: `de.unistuttgart.iaas.amyassist.PLUGINNAME.natlangMeta`  
+This file must contain all speech aim.xml file names
+The file has following structer:
+````
+.aims:
+SPEECHFILE1.aim.xml
+SPEECHFILE2.aim.xml
+````
 
 ## @Intent annotation
 This annotation is used to declare methods as speech methods. All methods referenced in the xml must have this annotation. Otherwise the method can't called from the manager.
