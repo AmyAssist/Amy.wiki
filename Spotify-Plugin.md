@@ -10,7 +10,7 @@ The following segments will explain the various features the plugin provides. Th
 
 ### Connect your Spotify account
 You have to connect your Spotify account once before you are able to use this feature. This works best in our [Web app](https://github.com/AmyAssist/Amy-Web). You can press the send button without fill out the text fields if you have a config file for spotify with client secret and client id. Optional you can enter your ClientID and the ClientSecret and press now on the send button. Now you get a link. Open this in new browser window and follow the instruction. After the login you get a link with a token. copy and paste this in the text field in the web app and press the sen button.  
-The link has following structure: http://localhost:8888/?code=CODE&state=... . Paste only the CODE part. 
+The link has following structure: `http://localhost:8888/?code=CODE&state=...` Paste only the CODE part. 
 
 ### Player features
 Here are all possible speech commands listed for the Spotify music player.  
