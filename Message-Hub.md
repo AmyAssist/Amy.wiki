@@ -47,11 +47,14 @@ MessageReceiver can use Services form the DI, so it can use the MessageHub to pu
 @MessageReceiver
 public class Example {
 
+	@Reference
+	private MyService service;
+
 	@Subscription("smarthome/+/+/music/play")
 	public void playMusic(String message, String topic) {
 		...
 		if (room.equals("all")) {
-		...
+			this.service.play();
 		} else {
 		...
 	}
@@ -65,3 +68,6 @@ public class Example {
 }
 
 ```
+
+Message receivers are components which have access to Services with the `@Reference`.
+Message receivers have request scope, so for each request(message) a new instance is created.
