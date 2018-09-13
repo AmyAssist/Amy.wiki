@@ -9,7 +9,9 @@ In the future it should be possible to create new events in the calendar by usin
 
 ## How to setup
 For this plugin you need to turn on the Google Calendar API:
-Go to your [Google Cloud Console](https://console.cloud.google.com/apis/credentials) and choose an existing project or create a new one. Then click on `Create credentials` in the `Credentials` tab. Choose the `OAuth client ID` option, `other` as Application type, enter a name and click on `create`. Now your new client ID and client secret is displayed, there you can press on `OK`. Then click on the download icon next to your OAuth 2.0 client ID and it should download a `.json` file. Rename it to `de.unistuttgart.iaas.amyassist.amy-plugin-calendar.properties` and save it in `Amy\config`.
+1. Go to your [Google Cloud Console](https://console.cloud.google.com/apis/credentials) and choose an existing project or create a new one. 
+2. Then click on `Create credentials` in the `Credentials` tab. Choose the `OAuth client ID` option, `other` as Application type, enter a name and click on `create`. Now your new client ID and client secret is displayed, there you can press on `OK`. 
+3. Next click on the download icon next to your OAuth 2.0 client ID and it should download a `.json` file. Rename it to `de.unistuttgart.iaas.amyassist.amy-plugin-calendar.properties` and save it in `Amy\config`.
 
 ## Plugin features
 The following segments will explain the various features the plugin provides. The commands presented will have jsgf form as there are sometimes too many possible alternatives for one command to list them entirely. You can read all about the jsgf form we use [here](https://github.com/AmyAssist/Amy/wiki/Annotations) at the paragraph `@Grammar`.
