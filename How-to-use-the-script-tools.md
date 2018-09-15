@@ -3,11 +3,11 @@ The project has various helper scripts located in [scripts](https://github.com/A
 # Overview
 | Script         | Description           | Type  |
 | -------------- | --------------------- | ----- |
-| [fixSingleFileComment](#fixSingleFileComment) | Replaces the file comment of the given file with the contents of `correctFileComment.txt` | bash |
-| [fixAllFileComments](#fixAllFileComments) | Searches all java files in the project directory and runs [fixSingleFileComment](#fixSingleFileComment) on them | bash |
-| [distributeEclipseSettings](#distributeEclipseSettings) | Copies all supplied files into all `.settings` directorys in the project. | bash |
-| [deployGH-Pages](#deployGH-Pages) | Does the necessary steps to generate the content for the github pages after a commit. | bash |
-| [deployDocker](#deployDocker) | Tags the docker image named amy-master-node with the correct name and pushes it to the docker hub. | bash |
+| [fixSingleFileComment](#fixsinglefilecomment) | Replaces the file comment of the given file with the contents of `correctFileComment.txt` | bash |
+| [fixAllFileComments](#fixallfilecomments) | Searches all java files in the project directory and runs [fixSingleFileComment](#fixSingleFileComment) on them | bash |
+| [distributeEclipseSettings](#distributeeclipsesettings) | Copies all supplied files into all `.settings` directorys in the project. | bash |
+| [deployGH-Pages](#deploygh-pages) | Does the necessary steps to generate the content for the github pages after a commit. | bash |
+| [deployDocker](#deploydocker) | Tags the docker image named amy-master-node with the correct name and pushes it to the docker hub. | bash |
 | [systemtest](#systemtest) | Runs a systemtest with the help of docker. | bash |
 
 # fixSingleFileComment
@@ -24,7 +24,7 @@ One parameter is required: The path of the file to be fixed.
 Type: `bash`  
 Code: [scripts/fixAllFileComments.sh](https://github.com/AmyAssist/Amy/blob/dev/scripts/fixAllFileComments.sh)
 ### Description
-This script replaces the file comment in all java files of the project. For that it searches all files ending in `.java` and runs [fixSingleFileComment](#fixSingleFileComment) on them. 
+This script replaces the file comment in all java files of the project. For that it searches all files ending in `.java` and runs [fixSingleFileComment](#fixdinglefilecomment) on them. 
 ### Requirements
 The file [`correctFileComment.txt`](https://github.com/AmyAssist/Amy/blob/dev/scripts/correctFileComment.txt) exists.
 ### Parameters
