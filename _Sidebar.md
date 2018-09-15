@@ -24,3 +24,4 @@
 ## How To's
  - [How to create a plugin](https://github.com/AmyAssist/Amy/wiki/How-to-create-a-plugin)
  - [How to test](https://github.com/AmyAssist/Amy/wiki/How-to-Test)
+ - [How to use the script tools](https://github.com/AmyAssist/Amy/wiki/How-to-use-the-script-tools)
