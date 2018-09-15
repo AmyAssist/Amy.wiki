@@ -4,7 +4,7 @@ The project has various helper scripts located in [scripts](https://github.com/A
 | Script         | Description           | Type  |
 | -------------- | --------------------- | ----- |
 | [fixSingleFileComment](#fixsinglefilecomment) | Replaces the file comment of the given file with the contents of `correctFileComment.txt` | bash |
-| [fixAllFileComments](#fixallfilecomments) | Searches all java files in the project directory and runs [fixSingleFileComment](#fixSingleFileComment) on them | bash |
+| [fixAllFileComments](#fixallfilecomments) | Searches all java files in the project directory and runs [fixSingleFileComment](#fixsinglefilecomment) on them | bash |
 | [distributeEclipseSettings](#distributeeclipsesettings) | Copies all supplied files into all `.settings` directorys in the project. | bash |
 | [deployGH-Pages](#deploygh-pages) | Does the necessary steps to generate the content for the github pages after a commit. | bash |
 | [deployDocker](#deploydocker) | Tags the docker image named amy-master-node with the correct name and pushes it to the docker hub. | bash |
@@ -29,6 +29,17 @@ This script replaces the file comment in all java files of the project. For that
 The file [`correctFileComment.txt`](https://github.com/AmyAssist/Amy/blob/dev/scripts/correctFileComment.txt) exists.
 ### Parameters
 No parameter.
+
+# distributeEclipseSettings
+Type: `bash`  
+Code: [scripts/distributeEclipseSettings.sh](https://github.com/AmyAssist/Amy/blob/dev/scripts/distributeEclipseSettings.sh)
+### Description
+This script distributes eclipse settings files to all eclipse projects in the project.
+It copies all files passed as parameters and copies them into all `.settings` directorys found in the project.
+### Requirements
+None
+### Parameters
+Each parameter is one settings file to copy.
 
 # deployGH-Pages
 Type: `bash`  
