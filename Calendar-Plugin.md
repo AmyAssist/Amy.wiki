@@ -9,9 +9,12 @@ In the future it should be possible to create new events in the calendar by usin
 
 ## How to setup
 For this plugin you need to turn on the Google Calendar API:
-1. Go to your [Google Cloud Console](https://console.cloud.google.com/apis/credentials) and choose an existing project or create a new one. 
-2. Then click on `Create credentials` in the `Credentials` tab. Choose the `OAuth client ID` option, `other` as Application type, enter a name and click on `create`. Now your new client ID and client secret is displayed, there you can press on `OK`. 
-3. Next click on the download icon next to your OAuth 2.0 client ID and it should download a `.json` file. Rename it to `de.unistuttgart.iaas.amyassist.amy-plugin-calendar.properties` and save it in `Amy\config`.
+1. Go to your [Google Cloud Console Dashboard](https://console.cloud.google.com/apis/dashboard) and then click on `ENABLE APIS AND SERVICES`
+2. Search for `Google Calendar API` and click on the result with the same name.
+3. Click on `Activate`. You will be redirect to your Dashboard.
+4. Go to your [Credentials](https://console.cloud.google.com/apis/credentials) (in the menu on the left) and choose an existing project or create a new one. 
+5. Then click on `Create credentials` in the `Credentials` tab. Choose the `OAuth client ID` option, `other` as Application type, enter a name and click on `create`. Now your new client ID and client secret is displayed, there you can press on `OK`. 
+6. Next click on the download icon next to your OAuth 2.0 client ID and it should download a `.json` file. Rename it to `de.unistuttgart.iaas.amyassist.amy-plugin-calendar.properties` and save it in `Amy\config`.
 
 To connect your Google Calendar to Amy in the current state you have to run the backend and say or type any of the calendar grammar. The authentication will send a link to the console and make an attempt to open it right away in your standard browser. There you can give Amy the authorisation to use your Google Calendar. This will be saved into `\temp\calendarauth\StoredCredential`.
 
