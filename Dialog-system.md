@@ -13,10 +13,10 @@ A intent consists of:
 * a reference to the method that should be called at the end of the intent. (required)
 * a grammar to match the possible commands. For grammar format see below. (required)
 * zero or more entity templates. the content of a entity template can accessed in the referenced method from the intent. you can use a predefined entity template (see below) in your entity template. a entity template consists of: 
-  * a entity template id. this is the id to find the entity in the referenced method. (required)
-  * a attribute if entity template is required. if false the entity does not need to be filled and no prompt can't be called. If true the entity must filled do complete the intent. A prompt is necessary if the entity is in a optional-group. (required)
+  * a entity template id. this is the id to find the entity in the referenced method. **Important:** the id must be in lower case letters(required)
+  * a attribute if entity template is required. if false the entity does not need to be filled and no prompt can't be called. If you try to get a not filled entity you get a null value. If true the entity must filled do complete the intent. A prompt is necessary if the entity is in a optional-group. (required)
   * a entity grammar. this is the grammar from a entity Template. This is a seperate grammar object and has no relation to intent grammar. This will be put into the given place. (required)
-  * a prompt. the prompt is called if a required entity is not filled. It delivers a query and wait for a new input. a prompt consists of:
+  * a prompt. the prompt is called if a required entity is not filled. It delivers a query and wait for a new input. The order of the questions depend on the order of the entitytemplates from the intent. A prompt consists of:
     * a grammar to match the input. This is a seperate grammar object and has no relation to intent grammar. (required)
     * a query text to output in some way. (required)
 
@@ -74,7 +74,7 @@ at the end of a grammar or alone in a prompt grammar can placed a wildcard with 
 * `play *`
 
 ### **Special wildcard with a maximum length of 5**
-this wildcard may not be used at the end of a grammer. It's necessary that is a word after this wildcard. The symbol for this is `+`
+this wildcard may not be used at the end of a grammer. It's necessary that is a word after this wildcard. The matching text can be 0-5 words long. The symbol for this is `+`
 
 #### Example:
 * `from + to + at`
