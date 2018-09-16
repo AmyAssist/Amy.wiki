@@ -16,7 +16,7 @@ For this plugin you need to turn on the Google Calendar API:
 5. Then click on `Create credentials` in the `Credentials` tab. Choose the `OAuth client ID` option, `other` as Application type, enter a name and click on `create`. Now your new client ID and client secret is displayed, there you can press on `OK`. 
 6. Next click on the download icon next to your OAuth 2.0 client ID and it should download a `.json` file. 
 7. Open the file in an Editor copy what is inside.
-8. Make a new file called `de.unistuttgart.iaas.amyassist.amy-plugin-calendar.properties`, write `CREDENTIALS_JSON=` then paste what you have copied before. Write in a new line `STORED_CREDENTIALS_PATH=` and behind it the path you want to choose, e.g. `temp/calendarauth`. 
+8. Make a new file called `de.unistuttgart.iaas.amyassist.amy-plugin-calendar.properties`, write `CREDENTIALS_JSON=` then paste what you have copied before.
 9. Save this file in `Amy/config`.
 
 To connect your Google Calendar to Amy in the current state you have to run the backend and say or type any of the calendar grammar. The authentication will send a link to the console and make an attempt to open it right away in your standard browser. There you can give Amy the authorisation to use your Google Calendar. This will be saved into `\temp\calendarauth\StoredCredential`.
