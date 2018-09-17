@@ -1,6 +1,6 @@
 Example XML (short version of the spotify plugin):  
 File Name: `SpotifySpeech.aim.xml`  
-````
+````xml
 <?xml version="1.0" encoding="utf-8"?>
 <AmyInteractionModel>
 	<Intent
