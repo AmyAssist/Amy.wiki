@@ -64,7 +64,7 @@ File Name: `SpotifySpeech.aim.xml`
 ````
 
 Java Code:
-````
+````java
 @SpeechCommand
 public class SpotifySpeech {
 
