@@ -36,7 +36,15 @@ SPEECHFILE2.aim.xml
 This annotation is used to declare methods as speech methods. All methods referenced in the xml must have this annotation. Otherwise the method can't call from the manager.
 
 ## @EntityProvider annotation
-
+With this annotation in a speech class you can define grammars during runtime. the annotation needs a name from an entity template that is defined in the xml and overwrite the grammar from this entity template. You can only use this entity template in prompt grammar and not in the intent grammar.
+Example:  
+````java
+@EntityProvider("tags")
+public List<String> provideTags(){
+    List<String> tags = getSomeTags();
+    return tags;
+}
+````
 ## Grammar Format
 The syntax is derived from [jsgf](https://www.w3.org/TR/jsgf/) with special characters for pre-defined grammar rules and some limitations like no Kleene star. 
 
@@ -88,7 +96,7 @@ this wildcard may not be used at the end of a grammar. It's necessary that is a 
 ## Predefined Entities
 The dialog system provides a set of predefined entities that can used for the grammar xml. Do not use the predefined entities in an intent or prompt grammar directly. The best practice is to create a own entity and put the predefined entity in the grammar from the entity.  
 Example:
-```
+````xml
 <EntityTemplate id="number" required="true">
 	<gram>{amyinteger}</gram>
 </EntityTemplate>
