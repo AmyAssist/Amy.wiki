@@ -1,6 +1,5 @@
-#
-
-Example XML (short version of the spotify plugin):  
+On this page is a full example of dialog with all necessary files. This example base on the Spotify plugin, but some methods are deleted or simplified for better understanding.
+# Example XML
 File Name: `SpotifySpeech.aim.xml`  
 ````xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -65,7 +64,7 @@ File Name: `SpotifySpeech.aim.xml`
 </AmyInteractionModel>
 ````
 
-Java Code:
+# Java Code
 ````java
 @SpeechCommand
 public class SpotifySpeech {
