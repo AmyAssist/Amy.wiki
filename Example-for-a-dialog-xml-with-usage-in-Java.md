@@ -1,6 +1,7 @@
 On this page is a full example of dialog with all necessary files. This example base on the Spotify plugin, but some methods are deleted or simplified for better understanding.
 # Example XML
-File Name: `SpotifySpeech.aim.xml`  
+File Name: `SpotifySpeech.aim.xml`
+Location: resource folder of the plugin  
 ````xml
 <?xml version="1.0" encoding="utf-8"?>
 <AmyInteractionModel>
@@ -65,6 +66,8 @@ File Name: `SpotifySpeech.aim.xml`
 ````
 
 # Java Code
+File name: `SpotifySpeech.java`
+Location: Source file directory of the plugin
 ````java
 @SpeechCommand
 public class SpotifySpeech {
@@ -143,4 +146,11 @@ public class SpotifySpeech {
 		return "Device not found";
 	}	
 }
+````
+# Natlang Meta file
+File name: `de.unistuttgart.iaas.amyassist.amy-plugin-spotify.natlangMeta`
+Location:`resources/META-INF`
+````
+.aims:
+SpotifySpeech.aim.xml
 ````
