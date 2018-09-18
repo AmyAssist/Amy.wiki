@@ -24,7 +24,7 @@ A full example [you can see here](https://github.com/AmyAssist/Amy/wiki/Example-
 
 ### natlangMeta XML
 this file must be in this folder: `src\main\resources\META-INF` of the plugin and has the following name schema: `de.unistuttgart.iaas.amyassist.PLUGINNAME.natlangMeta`  
-This file must contain all speech aim.xml file names
+This file must contain all speech aim.xml file names. This is necessary for the dialog system to find the dialog xmls.
 The file has following structer:
 ````
 .aims:
