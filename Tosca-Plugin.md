@@ -3,14 +3,14 @@ This plugin is an interface between Amy and the [OpenTosca](http://www.opentosca
 
 # Plugin Features
 ## List apps
-Speech command: `[list] [installed] (apps|applications)`  
-Action: The plugin uses the OpenTosca Container Client library to request this information from the api on the configured host.  
-Answer: The number and names of apps installed.
+- Speech command: `[list] [installed] (apps|applications)`  
+- Action: The plugin uses the OpenTosca Container Client library to request this information from the api on the configured host.  
+- Answer: The number and names of apps installed.
 
 ## Install app
-Speech command: `(install|deploy)` with Amy asking for the app and config name.
-Action: The plugin uses the OpenTosca Container Client library to find the app and the ConfigurationRegistry to find the config. Then it checks if the config has all keys, which are needed for the app set and if so installs the app via the OpenTosca Container Client library.
-Answer: A confirmation that the app is installing or any error that has occured.
+- Speech command: `(install|deploy)` with Amy asking for the app and config name.  
+- Action: The plugin uses the OpenTosca Container Client library to find the app and the ConfigurationRegistry to find the config. Then it checks if the config has all keys, which are needed for the app set and if so installs the app via the OpenTosca Container Client library.  
+- Answer: A confirmation that the app is installing or any error that has occured.
 
 # Configuration
 ## Properties file
