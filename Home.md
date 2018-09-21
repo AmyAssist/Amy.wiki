@@ -38,6 +38,7 @@ Then there are currently the following plugins:
  - [Spotify](https://github.com/AmyAssist/Amy/wiki/Spotify-Plugin)
  - [Systemtime](https://github.com/AmyAssist/Amy/wiki/Systemtime-Plugin)
  - [Weather](https://github.com/AmyAssist/Amy/wiki/Weather-Plugin)
+ - [Tosca](https://github.com/AmyAssist/Amy/wiki/Tosca-Plugin)
 
 ## How To's
  - [How to create a plugin](https://github.com/AmyAssist/Amy/wiki/How-to-create-a-plugin)
