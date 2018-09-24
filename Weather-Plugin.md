@@ -1,6 +1,6 @@
 # Plugin info
-This plugin provides you the most important weather data for the following days. The exitsting functionalities make it possible to get the weather forecast for [today](https://github.com/AmyAssist/Amy/wiki/Weather-Plugin#weather-today), [tomorrow](https://github.com/AmyAssist/Amy/wiki/Weather-Plugin#weather-tomorrow), [the weekend](https://github.com/AmyAssist/Amy/wiki/Weather-Plugin#weather-weekend) and the [following week](https://github.com/AmyAssist/Amy/wiki/Weather-Plugin#weather-week).  
-The informations given include the temperature maximum and minimum as well as the probability and sort of precipitation. On top of that it shows you the time of the sunrise and the sunset.  
+This plugin provides you the most important weather data for the following days. It is possible to get the weather forecast for [today](https://github.com/AmyAssist/Amy/wiki/Weather-Plugin#weather-today), [tomorrow](https://github.com/AmyAssist/Amy/wiki/Weather-Plugin#weather-tomorrow), [the weekend](https://github.com/AmyAssist/Amy/wiki/Weather-Plugin#weather-weekend) and the [current week](https://github.com/AmyAssist/Amy/wiki/Weather-Plugin#weather-week).  
+The information given includes the temperature maximum and minimum as well as the probability and sort of precipitation. On top of that it shows you the time of the sunrise and the sunset.  
 This feature is also available in our [web app](https://github.com/AmyAssist/Amy-Web).
 
 ## Plugin features
@@ -20,3 +20,8 @@ The informations given include the temperature maximum and minimum as well as th
 ### Weather week
 The command for Amy to get your weather report for the following week is `weather week`.  
 The informations given include the most important weather data for the next seven days.  
+
+## Weather in <location name>
+This command reads the current weather at almost any location on earth. The full grammar is:
+`[(whats|what is)] [the] weather [like] in {locationname}`
+Examples:
