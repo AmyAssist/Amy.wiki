@@ -24,4 +24,8 @@ The informations given include the most important weather data for the next seve
 ## Weather in <location name>
 This command reads the current weather at almost any location on earth. The full grammar is:
 `[(whats|what is)] [the] weather [like] in {locationname}`
+
 Examples:
+
+
+<img width="505" alt="bildschirmfoto 2018-09-24 um 15 47 20" src="https://user-images.githubusercontent.com/1275898/45955895-623de280-c011-11e8-90c6-5ddeb9b32f50.png">
