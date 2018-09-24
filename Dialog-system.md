@@ -133,5 +133,5 @@ with `{amydatetime}` you can get a LocalDateTime obejct with `entityData.getDate
 The grammar fo the date and time is: `DATE at TIME`  
 DATE and TIME see above.
 Example inputs for the 3.9.2018 at 10:00 am:
-* `3th of september 2018 at 10:00 a.m.
+* `3th of september 2018 at 10:00 a.m.`
 * `3.9 at 10 o clock`
