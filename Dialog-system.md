@@ -1,4 +1,4 @@
-This article is work in progress
+This article shows how to use the dialog system. With the dialog system you can ask amy something with speech or the web browser and the dialog system process the input. When some informations are missing, amy ask a question und you can answer. When all information is there, the method from the correct plugin is executed. The function is explained in the following article.
 
 # General things 
 
