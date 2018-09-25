@@ -11,5 +11,10 @@ The command for Amy to tell you the actual date is `[what] [is the] (date|day) [
 ### Year
 The command for Amy to tell you the actual year is `[what] year [do we have|is it|are we living in]`.
 ### Day of the week
-You can ask Amy what day of the week it is right now: `[what] (week day|day [of the] week) [do we have|is] [today]`. <br>
-Or you can ask her for any other date: `[what] (week day|day [of the] week) [do we have|is] on [{date}]`. If you don't tell her the date right away she will ask `At which date?` and you can answer with a `{date}`.
+Following command: `[what] (week day|day [of the] week) [do we have|is|was] [the] [{date}]`. <br>
+You can ask `what week day do we have today` and Amy will answer you this question. <br>
+If you don't add `today|tomorrow` or any date she will ask `At which date?` and you can answer with `today` or `tomorrow` or a date. 
+### How many days
+You can ask Amy how many days are between today and any other date with the following command: <br>
+`How many days [have passed] (until|since) [the {date}]` <br>
+If the date is missing she will ask `Which date?` and you can answer with a date.
