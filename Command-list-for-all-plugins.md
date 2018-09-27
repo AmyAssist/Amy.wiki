@@ -9,8 +9,15 @@ This page show nearly all plugin speech commands. For more details look in the r
 - resume
 - play some music
 - set music volume to full|mute|up|down
-- set music volume to <number> percent
-- get [<number>] own|featured playlists
-- play own|featured playlist <number>
+- set music volume to {number} percent
+- get [{number}] own|featured playlists
+- play own|featured playlist {number}
 - play this song|album|artist|playlist
 ### Dialogs
+- play following song|album|artist|playlist
+  - {name to play}
+- set music device by name
+  - {name from a device}
+
+
+
