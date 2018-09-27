@@ -4,7 +4,7 @@ The information given includes the temperature maximum and minimum as well as th
 This feature is also available in our [web app](https://github.com/AmyAssist/Amy-Web).
 
 ## Plugin features
-The following segments will explain the various features the plugin provides. The commands presented will have agf form  as there are sometimes too many possible alternatives for one command to list them entirely. For all possible command variation see in [WeatherSpeech.aim.xml]https://github.com/AmyAssist/Amy/blob/dev/plugins/weather/src/main/resources/WeatherSpeech.aim.xml) You can read all about the agf form and dialogs [here](https://github.com/AmyAssist/Amy/wiki/Dialog-system#grammar-format).
+The following segments will explain the various features the plugin provides. The commands presented will have agf form  as there are sometimes too many possible alternatives for one command to list them entirely. For all possible command variation see in [WeatherSpeech.aim.xml](https://github.com/AmyAssist/Amy/blob/dev/plugins/weather/src/main/resources/WeatherSpeech.aim.xml) You can read all about the agf form and dialogs [here](https://github.com/AmyAssist/Amy/wiki/Dialog-system#grammar-format).
 ### Weather today
 The command for Amy to get your weather report for today is `weather today`.  
 The informations given include the temperature maximum and minimum as well as the probability and sort of precipitation. On top of that it shows you the time of the sunrise and the sunset. 
