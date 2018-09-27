@@ -19,7 +19,7 @@
  - [Navigation](https://github.com/AmyAssist/Amy/wiki/Navigation-Plugin)
  - [Spotify](https://github.com/AmyAssist/Amy/wiki/Spotify-Plugin)
  - [Systemtime](https://github.com/AmyAssist/Amy/wiki/Systemtime-Plugin)
- - [Timer](https://github.com/AmyAssist/Amy/wiki/Timer)
+ - [Timer](https://github.com/AmyAssist/Amy/wiki/Timer-Plugin)
  - [Weather](https://github.com/AmyAssist/Amy/wiki/Weather-Plugin)
  - [Tosca](https://github.com/AmyAssist/Amy/wiki/Tosca-Plugin)
 
