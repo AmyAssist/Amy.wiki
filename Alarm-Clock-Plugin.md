@@ -9,17 +9,17 @@ The following segments will explain the various features the plugin provides.
 The commands presented will have jsgf form as there are sometimes too many possible alternatives for one command to list them entirely. You can read all about the jsgf form we use [here](https://github.com/AmyAssist/Amy/wiki/Annotations) at the paragraph `@Grammar`   
 
 ### Creating alarms
-There are multiple working speech commands to create an alarm.  
+There are multiple working speech commands to create an alarm. You can set the alarms for today and tomorrow.  
 
-#### 1: `(set|create) alarm (at|for|on) (#|quarter|half) (past|to) # [am|pm]` 
+#### 1: `(set|create) alarm (at|for|on) (#|quarter|half) (past|to) # [am|pm] (today|tomorrow)` 
 The `#` have to be replaced with your desired numbers. This is a very intuitive way to create an alarm, close to the natural English language.
 
-#### 2: `(set|create) alarm (at|for|on) # oh # [am|pm]`  
+#### 2: `(set|create) alarm (at|for|on) # oh # [am|pm] (today|tomorrow)`  
 The first `#` represents the hour of the alarm, ranging from 0 to 23. It is also possible to only use the numbers from 0 to 12 with the addition of am or pm.  
 The second `#` stands for the minute of the alarm, ranging from 0 to 60.  
 The alarm will ring at the given hour, the given minute and 0 seconds of the next occurence of the set time of day.
 
-#### 3: `(set|create) alarm (at|for|on) # oh clock [am|pm]`
+#### 3: `(set|create) alarm (at|for|on) # oh clock [am|pm] (today|tomorrow)`
 Use this command if you want to set your alarm on a specific hour but not a minute.  
 The `#` represents the hour of the alarm. The minute will default to `0`
 
