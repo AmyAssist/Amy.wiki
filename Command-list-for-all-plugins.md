@@ -64,6 +64,16 @@ This page show nearly all plugin speech commands. For more details look in the r
 - set music device by name
   - {name from a device}
 
+## Systemtime
+- [what|tell me the] time [is it]
+- [what|tell me] [is] [the] (date|day) [is] [today]
+- [what|tell me the] year [do we have|is it|are we living in]
+### Dialogs
+- [what] (week day|day [of the] week) [do we have|is|was] [the] [{date}]
+  - {date}
+- How many days [have passed] (until|since) [the {date}]
+  - {date}
+
 ## Timer
 - get all timers
 - get timer {number}
