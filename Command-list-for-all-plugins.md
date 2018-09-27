@@ -19,5 +19,22 @@ This page show nearly all plugin speech commands. For more details look in the r
 - set music device by name
   - {name from a device}
 
-
-
+## Navigation
+- when i have to go from {start} to {end} by {car|public transport|bike} at {date|time}
+- best transport from {start} to {end} at {date|time}
+- from {start} to {end} by {car|public transport|bike} at {date|time} 
+### Dialogs
+- when i have to go
+  - [from] {start}
+  - [to] {end}
+  - [by] {car|public transport|bike} 
+  - [at] {date|time}
+- best transport
+  - [from] {start}
+  - [to] {end}
+  - [at] {date|time}
+- route 
+  - [from] {start}
+  - [to] {end}
+  - [by] {car|public transport|bike} 
+  - [at] {date|time}
