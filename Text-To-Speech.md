@@ -1,4 +1,4 @@
-For text to speech we use the library [MaryTTS][https://github.com/marytts/marytts).
+For text to speech we use the library [MaryTTS](https://github.com/marytts/marytts).
 
 It produces AudioInputStreams, whose bytes we copy over into a SourceDataLine from the java AudioSystem.
 This is important, because like that we don't need to close the SourceDataLine, which doesn't work under most linux systems.
