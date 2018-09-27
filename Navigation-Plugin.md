@@ -11,7 +11,7 @@ GOOGLE_API_KEY=YOUR-KEY
 ````
 
 ## Plugin features
-The following segments will explain the various features the plugin provides. The commands presented will have agf form  as there are sometimes too many possible alternatives for one command to list them entirely. For all possible command variation see in [NavigationSpeech.xml](https://github.com/AmyAssist/Amy/blob/dev/plugins/navigation/src/main/resources/NavigationSpeech.aim.xml) You can read all about the agf form [here](https://github.com/AmyAssist/Amy/wiki/Dialog-system#grammar-format).
+The following segments will explain the various features the plugin provides. The commands presented will have agf form  as there are sometimes too many possible alternatives for one command to list them entirely. For all possible command variation see in [NavigationSpeech.xml](https://github.com/AmyAssist/Amy/blob/dev/plugins/navigation/src/main/resources/NavigationSpeech.aim.xml) You can read all about the agf form and dialogs [here](https://github.com/AmyAssist/Amy/wiki/Dialog-system).
 
 ### Route time
 To calculate the route time from a starting point A to your destination point B the speech command is  
