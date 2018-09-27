@@ -38,6 +38,16 @@ Location: resource folder of the plugin
 		</EntityTemplates>
 	</Intent>
 
+        <Intent
+		ref="de.unistuttgart.iaas.amyassist.amy.plugin.spotify.SpotifySpeech.searchASong">
+		<gram>play this song {name}</gram>
+		<EntityTemplates>
+			<EntityTemplate id="name" required="true">
+				<gram>*</gram>
+			</EntityTemplate>
+		</EntityTemplates>
+	</Intent>
+
 	<Intent
 		ref="de.unistuttgart.iaas.amyassist.amy.plugin.spotify.SpotifySpeech.volumePercent">
 		<gram> (set [music] volume [to] |spotify) {volume} percent
@@ -75,14 +85,14 @@ public class SpotifySpeech {
 	@Reference
 	private PlayerLogic playerLogic;
 	
-	@Intent()
+	@Intent
 	public String getCurrentSong(Map<String, EntityData> entites) {
 		...
 		return currentSong;
 	}
 
 	
-	@Intent()
+	@Intent
 	public String getPlaylists(Map<String, EntityData> entites) {
 		StringBuilder builder = new StringBuilder();
 		int amount;
@@ -102,7 +112,7 @@ public class SpotifySpeech {
 		return stringWithPlaylistData;
 	}
 
-	@Intent()
+	@Intent
 	public String control(Map<String, EntityData> entites) {
 		switch (entites.get("type").getString()) {
 		case "back":
@@ -122,8 +132,12 @@ public class SpotifySpeech {
 		}
 		return "OK";
 	}
+       @Intent
+       public String searchASong(Map<String, EntityData> entites) {
+		playTrack(entities.get("name"));
+       }
 
-	@Intent()
+	@Intent
 	public String volumePercent(Map<String, EntityData> entites) {
 		int volume = this.playerLogic.setVolume(entites.get("volume").getNumber());
 		return (volume != -1) ? "Volume: " + volume + " percent" : "Wrong volume range";
@@ -135,7 +149,7 @@ public class SpotifySpeech {
 		return deviceNames;
 	}
 
-	@Intent()
+	@Intent
 	public String setDeviceName(Map<String, EntityData> entites) {
 		for (DeviceEntity device : this.deviceLogic.getDevices()) {
 			if (device.getName().equalsIgnoreCase(entites.get("devicename").getString())) {
