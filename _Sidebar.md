@@ -22,6 +22,7 @@
  - [Timer](https://github.com/AmyAssist/Amy/wiki/Timer-Plugin)
  - [Weather](https://github.com/AmyAssist/Amy/wiki/Weather-Plugin)
  - [Tosca](https://github.com/AmyAssist/Amy/wiki/Tosca-Plugin)
+ - [Command list](https://github.com/AmyAssist/Amy/wiki/Command-list-for-all-plugins)
 
 ## How To's
  - [How to create a plugin](https://github.com/AmyAssist/Amy/wiki/How-to-create-a-plugin)
