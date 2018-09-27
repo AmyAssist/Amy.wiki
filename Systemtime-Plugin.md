@@ -7,9 +7,9 @@ The following segments will explain the various features the plugin provides. Th
 ### Time
 The command for Amy to tell you the actual systemtime is `[what|tell me the] time [is it]`.
 ### Date
-The command for Amy to tell you the actual date is `[what] [is the] (date|day) [is] [today]`.
+The command for Amy to tell you the actual date is `[what|tell me] [is] [the] (date|day) [is] [today]`.
 ### Year
-The command for Amy to tell you the actual year is `[what] year [do we have|is it|are we living in]`.
+The command for Amy to tell you the actual year is `[what|tell me the] year [do we have|is it|are we living in]`.
 ### Day of the week
 Following command: `[what] (week day|day [of the] week) [do we have|is|was] [the] [{date}]`. <br>
 You can ask `what week day do we have today` and Amy will answer you this question. <br>
