@@ -10,6 +10,21 @@ This page show nearly all plugin speech commands. For more details look in the r
 - activate alarm {number}
 - edit alarm {number} to {time} [{day}]
 
+## Calendar
+- [which|what|do i have] [any] (events|appointments) [do i have] [at] [{date}]
+  - {date}
+- what (is|are) my next [{number}] event
+  - {number} [event]
+- [create|make] new [{allday}] (event|appointment) [from [the] {startdate} [at {starttime}]] [(to|until) [the] {enddate} [at {endtime}]] [with {remindertype} [notification]] [[at ]{remindertime}[ earlier]] [(named|called) {title}]
+  - {title}
+  - (yes|true|no|false)
+  - [at] [the] {startdate} [at {starttime}]
+  - [at] [the] {enddate} [at {endtime}]
+  - {description}
+  - {location}
+  - [via|as] (email|popup)
+  - {remindertimevalue} (minutes|min|hours|days)
+
 ## Navigation
 - when i have to go from {start} to {end} by {car|public transport|bike} at {date|time}
 - best transport from {start} to {end} at {date|time}
