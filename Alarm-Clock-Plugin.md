@@ -5,8 +5,7 @@ This plugin makes it possible to [set](https://github.com/AmyAssist/Amy/wiki/Ala
 All alarms are stored in the registry
 
 ## Plugin features
-The following segments will explain the various features the plugin provides.
-The commands presented will have jsgf form as there are sometimes too many possible alternatives for one command to list them entirely. You can read all about the jsgf form we use [here](https://github.com/AmyAssist/Amy/wiki/Annotations) at the paragraph `@Grammar`   
+The following segments will explain the various features the plugin provides. The commands presented will have agf form  as there are sometimes too many possible alternatives for one command to list them entirely. For all possible command variation see in [AlarmclockSpeech.aim.xml](https://github.com/AmyAssist/Amy/blob/dev/plugins/alarmclock/src/main/resources/AlarmclockSpeech.aim.xml) You can read all about the agf form and dialogs [here](https://github.com/AmyAssist/Amy/wiki/Dialog-system#grammar-format).
 
 ### Creating alarms
 There are multiple working speech commands to create an alarm. You can set the alarms for today and tomorrow.  
