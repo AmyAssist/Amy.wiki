@@ -3,7 +3,7 @@ This plugin provides some examples to understand how we implement our features a
 You can also read an explanation to the structure of the plugins [here](https://github.com/AmyAssist/Amy/wiki/How-to-create-a-plugin).
 
 ## Plugin features
-The following segments will explain the various features the plugin provides. The commands presented will have jsgf form as there are sometimes too many possible alternatives for one command to list them entirely. You can read all about the jsgf form we use [here](https://github.com/AmyAssist/Amy/wiki/Annotations) at the paragraph `@Grammar`.
+The following segments will explain the various features the plugin provides. The commands presented will have agf form  as there are sometimes too many possible alternatives for one command to list them entirely. For all possible command variation see in [HelloWorldSpeech.aim.xml](https://github.com/AmyAssist/Amy/blob/dev/plugins/example/src/main/resources/HelloWorldSpeech.aim.xml) You can read all about the agf form and dialogs [here](https://github.com/AmyAssist/Amy/wiki/Dialog-system#grammar-format).
 
 ### Hello
 This is a very simple command to start with. The code is very easy structured to understand how Amy works.  
