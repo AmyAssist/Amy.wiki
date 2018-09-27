@@ -4,7 +4,7 @@ Another useful feature is, that after saving your contacts to the registry, Amy 
 You can also [send](https://github.com/AmyAssist/Amy/wiki/Email-Plugin#send-an-email) an example email but this feature is still in progress and will be fully available in the future.
 
 ## Plugin features
-The following segments will explain the various features the plugin provides. The commands presented will have jsgf form as there are sometimes too many possible alternatives for one command to list them entirely. You can read all about the jsgf form we use [here](https://github.com/AmyAssist/Amy/wiki/Annotations) at the paragraph `@Grammar`.
+The following segments will explain the various features the plugin provides. The commands presented will have agf form  as there are sometimes too many possible alternatives for one command to list them entirely. For all possible command variation see in [EmailSpeech.aim.xml](https://github.com/AmyAssist/Amy/blob/dev/plugins/email/src/main/resources/EmailSpeech.aim.xml) You can read all about the agf form and dialogs [here](https://github.com/AmyAssist/Amy/wiki/Dialog-system).
 
 ### New messages
 This feature allows you to simply ask Amy if you have new emails. The command, which has to be used is `new messages`. Amy gives you only the information if you have new mails or not, so this will not include specific details like the subject of the new emails.
