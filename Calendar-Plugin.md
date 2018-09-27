@@ -22,7 +22,7 @@ For this plugin you need to turn on the Google Calendar API:
 To connect your Google Calendar to Amy in the current state you have to run the backend and say or type any of the calendar grammar. The authentication will send a link to the console and make an attempt to open it right away in your standard browser. There you can give Amy the authorisation to use your Google Calendar. This will be saved into `\temp\calendarauth\StoredCredential`.
 
 ## Plugin features
-The following segments will explain the various features the plugin provides. The commands presented will have jsgf form as there are sometimes too many possible alternatives for one command to list them entirely. You can read all about the jsgf form we use [here](https://github.com/AmyAssist/Amy/wiki/Annotations) at the paragraph `@Grammar`.
+The following segments will explain the various features the plugin provides. The commands presented will have agf form  as there are sometimes too many possible alternatives for one command to list them entirely. For all possible command variation see in [CalendarSpeech.aim.xml](https://github.com/AmyAssist/Amy/blob/dev/plugins/calendar/src/main/resources/CalendarSpeech.aim.xml) You can read all about the agf form and dialogs [here](https://github.com/AmyAssist/Amy/wiki/Dialog-system).
 
 ### Calendar events at a date
 The command for Amy to get your calendar events for any date is `[which|what|do i have] [any] (events|appointments) [do i have] [at] [{date}]`.
