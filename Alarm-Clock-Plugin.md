@@ -35,7 +35,7 @@ To deactivate an alarm, use `deactivate alarm #`, the hashtag representing the i
 Regarding the activation of alarms, use the command `activate alarm #`, the `#` referring to the corresponding alarm id.
 
 ### Output of alarms
-If you wish to get details of your set alarms and timers, use the command `get alarm #`, where the hashtag is representing the alarm id. 
+If you wish to get details of your set alarms, use the command `get alarm #`, where the hashtag is representing the alarm id. 
 This command will give you the time when it will ring and if it is activated.  
 It is also possible, to get every alarm with the command `get all alarms`  
 This command will give you the id, ring time and state of activation of every alarm that is stored.
