@@ -10,7 +10,7 @@ The core contains a few major sub categories:
  - The speech classes
    - Speech recognition
    - [Text to speech](https://github.com/AmyAssist/Amy/wiki/Text-To-Speech)
- - The [MessageHub](https://github.com/AmyAssist/Amy/wiki/MessageHub)
+ - The MessageHub
  - The persistence classes
    - Database connection
    - Registry
