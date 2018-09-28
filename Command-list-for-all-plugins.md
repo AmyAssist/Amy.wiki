@@ -1,6 +1,6 @@
 This page show nearly all plugin speech commands. For more details look in the respective plugin wiki article  
 
-## Alarmclock
+## [Alarmclock](https://github.com/AmyAssist/Amy/wiki/Alarm-Clock-Plugin)
 - [set|create] [an|a|new] alarm [(at|for|on) {time}] [today|tomorrow]
   - [at|for|on] {time}
 - (delete|reset) all alarms
@@ -11,7 +11,7 @@ This page show nearly all plugin speech commands. For more details look in the r
 - get all alarms
 - edit alarm {number} to {time} [today|tomorrow]
 
-## Calendar
+## [Calendar](https://github.com/AmyAssist/Amy/wiki/Calendar-Plugin)
 - [what (is|are)] my next [{number}] (events|appointments)
   - {number} [events|appointments]
 - [which|what|do i have] [any] [is in my] (calendar|events|appointments) [do i have] [at] [{date}]
@@ -26,7 +26,7 @@ This page show nearly all plugin speech commands. For more details look in the r
   - [via|as] (email|popup)
   - {amyinteger} (minutes|min|hours|days)
 
-## E-Mail
+## [E-Mail](https://github.com/AmyAssist/Amy/wiki/Email-Plugin)
 - [do i have|are there] [any] new [important] (messages|mails|miles)
 - connect to [amy] mail
 - disconnect from [amy] mail
@@ -45,7 +45,7 @@ This page show nearly all plugin speech commands. For more details look in the r
 ## Mensa
 - ([tell me] what [s|is|does] (the mensa offer|for (lunch|dinner))|i wonder if i will eat) [{amydate}]
 
-## Navigation
+## [Navigation](https://github.com/AmyAssist/Amy/wiki/Navigation-Plugin)
 `{mode} = (car|public transport|bike)`
 
 `{time} = ({amytime}|{amydatetime})`
@@ -90,7 +90,7 @@ This page show nearly all plugin speech commands. For more details look in the r
 - one does not simply
 - (say|repeat) `{phrase}`
 
-## Spotify  
+## [Spotify](https://github.com/AmyAssist/Amy/wiki/Spotify-Plugin)  
 - (get|list) (music|spotify) devices
 - (what|get current [playing]) (song|track) [do i listen to]
 - (get|list) [`{amyinteger}`] [own|featured] playlists
@@ -111,7 +111,7 @@ This page show nearly all plugin speech commands. For more details look in the r
 - set (spotify|music) device by name
   - [to device] `{devicename}`
 
-## Systemtime
+## [Systemtime](https://github.com/AmyAssist/Amy/wiki/Systemtime-Plugin)
 - [what|tell me the] time [is it]
 - [what|tell me] [is] [the] (date|day) [is] [today]
 - [what|tell me the] year [do we have|is it|are we living in]
@@ -120,7 +120,7 @@ This page show nearly all plugin speech commands. For more details look in the r
 - [How many] days [have passed] (until|since) [the `{amydate}`]
   - `{amydate}`
 
-## Timer
+## [Timer](https://github.com/AmyAssist/Amy/wiki/Timer-Plugin)
 - (set|create) [a] timer (for|on|at) [`{amyinteger}` hour] [`{amyinteger}` minute] [`{amyinteger}` second]
 - pause timer `{amyinteger}`
 - (resume|reactivate) timer `{amyinteger}`
@@ -130,14 +130,14 @@ This page show nearly all plugin speech commands. For more details look in the r
 - get all timers
 - when (does|is) timer `{amyinteger}` (ringing|ring)
 
-## Tosca
+## [Tosca](https://github.com/AmyAssist/Amy/wiki/Tosca-Plugin)
 - [list] [installed] (apps|applications)
 - tell me when (finished|installed)
 - (install|deploy)
   - `{app}`
   - `{config}`
 
-## Weather
+## [Weather](https://github.com/AmyAssist/Amy/wiki/Weather-Plugin)
 - [how is the] weather [like] today
 - [how is the] weather [like] tomorrow
 - [how is the] weather [like] [for the next] week
