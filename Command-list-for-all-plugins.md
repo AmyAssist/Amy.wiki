@@ -121,15 +121,29 @@ This page show nearly all plugin speech commands. For more details look in the r
   - `{amydate}`
 
 ## Timer
-- get all timers
-- get timer {number}
-- (set|create) timer (for|on|at) [hour] [minute] [second]
+- (set|create) [a] timer (for|on|at) [`{amyinteger}` hour] [`{amyinteger}` minute] [`{amyinteger}` second]
+- pause timer `{amyinteger}`
+- (resume|reactivate) timer `{amyinteger}`
 - delete all timers
-- delete timer {number}
-- pause timer {number}
-- (resume|reactivate) timer {number}
-- when (does|is) timer {number} (ringing|ring)
+- delete timer `{amyinteger}`
+- get timer `{amyinteger}`
+- get all timers
+- when (does|is) timer `{amyinteger}` (ringing|ring)
 
 ## Tosca
+- [list] [installed] (apps|applications)
+- tell me when (finished|installed)
+- (install|deploy)
+  - `{app}`
+  - `{config}`
 
 ## Weather
+- [how is the] weather [like] today
+- [how is the] weather [like] tomorrow
+- [how is the] weather [like] [for the next] week
+- [how is the] weather [on the] weekend
+- [(will|is) it (gonna|going to)] rain (today|tomorrow|on the weekend) [(at|in) `{locationname}`]
+- [(will|is) it (gonna|going to)] rain [(at|in) `{locationname}`] (today|tomorrow|on the weekend)
+- (set|change) weather location [to `{weatherlocation}`]
+  - [to] [location] `{weatherlocation}`
+-[whats|what (is|s)|how is] [the] weather [like] in `{locationname}`
