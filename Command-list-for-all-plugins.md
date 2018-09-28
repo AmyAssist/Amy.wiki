@@ -1,41 +1,45 @@
 This page show nearly all plugin speech commands. For more details look in the respective plugin wiki article  
 
 ## [Alarmclock](https://github.com/AmyAssist/Amy/wiki/Alarm-Clock-Plugin)
-- [set|create] [an|a|new] alarm [(at|for|on) {time}] [today|tomorrow]
-  - [at|for|on] {time}
+- [set|create] [an|a|new] alarm [(at|for|on) `{amytime}`] [today|tomorrow]
+  - [at|for|on] `{amytime}`
 - (delete|reset) all alarms
-- delete alarm {number}
-- deactivate alarm {number}
-- activate alarm {number}
-- (get|read) alarm [number] {number}
+- delete alarm `{amyinteger}`
+- deactivate alarm `{amyinteger}`
+- activate alarm `{amyinteger}`
+- (get|read) alarm [number] `{amyinteger}`
 - get all alarms
-- edit alarm {number} to {time} [today|tomorrow]
+- edit alarm `{amyinteger}` to `{amytime}` [today|tomorrow]
 
 ## [Calendar](https://github.com/AmyAssist/Amy/wiki/Calendar-Plugin)
-- [what (is|are)] my next [{number}] (events|appointments)
-  - {number} [events|appointments]
-- [which|what|do i have] [any] [is in my] (calendar|events|appointments) [do i have] [at] [{date}]
-  - {date}
-- [create|make] new [{allday}] (event|appointment) [from [the] {start}] [(to|until) [the] {end}] [with {remindertype} [notification]] [ [at] {remindertime} [earlier] ] [(named|called) {title}]
+`{start} & {end} = {amydate}|{amydatetime}`
+
+`{description} & {location} = * `
+
+- [what (is|are)] my next [`{amyinteger}`] (events|appointments)
+  - `{amyinteger}` [events|appointments]
+- [which|what|do i have] [any] [is in my] (calendar|events|appointments) [do i have] [at] [`{amydate}`]
+  - `{amydate}`
+- [create|make] new [{allday}] (event|appointment) [from [the] `{start}`] [(to|until) [the] `{end}`] [with (email|popup) [notification]] [ [at] `{amyinteger}` (minutes|min|hours|days) [earlier] ] [(named|called) {title}]
   - {title}
   - (yes|true|no|false)
-  - [at] [the] {startdate} [at {starttime}]
-  - [at] [the] {enddate} [at {endtime}]
-  - {description}
-  - {location}
+  - [at] [the] `{start}`
+  - [at] [the] `{end}`
+  - `{description}`
+  - `{location}`
   - [via|as] (email|popup)
-  - {amyinteger} (minutes|min|hours|days)
+  - `{amyinteger}` (minutes|min|hours|days)
 
 ## [E-Mail](https://github.com/AmyAssist/Amy/wiki/Email-Plugin)
 - [do i have|are there] [any] new [important] (messages|mails|miles)
 - connect to [amy] mail
 - disconnect from [amy] mail
 - how many [new] [important] (messages|mails|miles) [do i have]
-- (read|get) (all|{amyinteger}) [important] (messages|mails)
+- (read|get) (all|`{amyinteger}`) [important] (messages|mails)
 
 ## Example
 - say hello
-- repeat (hello|good morning|something) [{amyinteger} times]
+- repeat (hello|good morning|something) [`{amyinteger}` times]
   - {amyinteger} times
 - get contacts
 - test contacts registry
@@ -43,7 +47,7 @@ This page show nearly all plugin speech commands. For more details look in the r
 - test custom registry
 
 ## Mensa
-- ([tell me] what [s|is|does] (the mensa offer|for (lunch|dinner))|i wonder if i will eat) [{amydate}]
+- ([tell me] what [s|is|does] (the mensa offer|for (lunch|dinner))|i wonder if i will eat) [`{amydate}`]
 
 ## [Navigation](https://github.com/AmyAssist/Amy/wiki/Navigation-Plugin)
 `{mode} = (car|public transport|bike)`
