@@ -1,4 +1,4 @@
-This page show nearly all plugin speech commands. For more details look in the respective plugin wiki article  
+This page show nearly all plugin speech commands. For more details look in the respective plugin wiki article.  
 
 ## [Alarmclock](https://github.com/AmyAssist/Amy/wiki/Alarm-Clock-Plugin)
 - [set|create] [an|a|new] alarm [(at|for|on) `{amytime}`] [today|tomorrow]
@@ -150,3 +150,5 @@ This page show nearly all plugin speech commands. For more details look in the r
 - (set|change) weather location [to `{weatherlocation}`]
   - [to] [location] `{weatherlocation}`
 - [whats|what (is|s)|how is] [the] weather [like] in `{locationname}`
+
+For `{amyinteger}, {amydate}, {amydatetime} and {amytime}` see [dialog system](https://github.com/AmyAssist/Amy/wiki/Dialog-system).
