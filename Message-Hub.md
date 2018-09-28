@@ -19,6 +19,9 @@ We restrict first topic levels to the following system level topics:
 ## System Level Topics 
 
 ### `smarthome`
+```
+smarthome/{location}/{room}/{function}
+```
 Examples:
 * `smarthome/home/kitchen`
 * `smarthome/home/`
@@ -30,7 +33,18 @@ Every topic level after this can be used as desired.
 ### `system`
 tba
 ### `user`
-tba
+```
+user/{user}/{topic}
+```
+Example:
+* `user/Max/notification`
+
+The 2nd topic levels specify the user.
+This can be done by a unique user identifier, the user name, the real name, an alias, the email, ...
+
+Because of the variety of the connected MQTT devices there can't be a centralized user management.
+Each topic must define how users are identified in its domain.
+
 ### `info` 
 tba
 
