@@ -27,35 +27,51 @@ This page show nearly all plugin speech commands. For more details look in the r
   - {amyinteger} (minutes|min|hours|days)
 
 ## E-Mail
-- [do i have|are there] new [{important}] (messages|mails)
-- how many [new] [{important}] (messages|mails|miles) [do i have]
-- read ({selection}) [{important}] (messages|mails)
-  - {selection} can be "all" or a certain amount as number
-- disconnect from mail
+- [do i have|are there] [any] new [important] (messages|mails|miles)
+- connect to [amy] mail
+- disconnect from [amy] mail
+- how many [new] [important] (messages|mails|miles) [do i have]
+- (read|get) (all|{amyinteger}) [important] (messages|mails)
 
 ## Example
+- say hello
+- repeat (hello|good morning|something) [{amyinteger} times]
+  - {amyinteger} times
+- get contacts
+- test contacts registry
+- test location registry
+- test custom registry
 
 ## Mensa
+- ([tell me] what [s|is|does] (the mensa offer|for (lunch|dinner))|i wonder if i will eat) [{amydate}]
 
 ## Navigation
-- when i have to go from {start} to {end} by {car|public transport|bike} at {date|time}
-- best transport from {start} to {end} at {date|time}
-- from {start} to {end} by {car|public transport|bike} at {date|time} 
-### Dialogs
-- when i have to go
-  - [from] {start}
-  - [to] {end}
-  - [by] {car|public transport|bike} 
-  - [at] {date|time}
+`{mode} = (car|public transport|bike)`
+
+`{time} = ({amytime}|{amydatetime})`
+
+`{start} & {end} = you can either use addresses from the location registry with their tag or say a location`
+
+- when [do] i have to (go|leave) [by `{mode}`]
+  - [from] `{start}`
+  - [to] `{end}`
+  - [by] `{mode}` 
+  - [at] `{time}`
+- when [do] i have to go from `{start}` to {end} [`{mode}`] [at `{time}`]
+  - [by] `{mode}` 
+  - [at] `{time}`
 - best transport
-  - [from] {start}
-  - [to] {end}
-  - [at] {date|time}
-- route 
-  - [from] {start}
-  - [to] {end}
-  - [by] {car|public transport|bike} 
-  - [at] {date|time}
+  - [from] `{start}`
+  - [to] `{end}`
+  - [at] `{time}`
+- best transport from `{start}` to `{end}` [at `{time}`]
+  - [at] `{time}`
+- route [by `{mode}`]
+  - [from] `{start}`
+  - [to] `{end}`
+  - [by] `{mode}` 
+  - `{time}`
+- [route] from `{start}` to `{end}` by `{mode}` [[at]`{time}`]
 
 ## Social
 
