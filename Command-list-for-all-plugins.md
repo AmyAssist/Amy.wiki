@@ -2,7 +2,7 @@ This page show nearly all plugin speech commands. For more details look in the r
 
 ## Alarmclock
 - [set|create] [an|a|new] alarm [(at|for|on) {time}] [today|tomorrow]
-  - [(at|for|on)] {time}
+  - [at|for|on] {time}
 - (delete|reset) all alarms
 - delete alarm {number}
 - deactivate alarm {number}
