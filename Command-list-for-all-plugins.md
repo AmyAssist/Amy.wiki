@@ -87,37 +87,38 @@ This page show nearly all plugin speech commands. For more details look in the r
 - what [does] the fox say
 - valar morghulis
 - what do your (elfeyes|elf eyes) see
-- (1|one) does not simply
+- one does not simply
 - (say|repeat) `{phrase}`
 
 ## Spotify  
-- get music devices
-- get current song
-- back
-- skip
-- pause/stop
-- resume
+- (get|list) (music|spotify) devices
+- (what|get current [playing]) (song|track) [do i listen to]
+- (get|list) [`{amyinteger}`] [own|featured] playlists
+  - (own|featured) playlists
 - play some music
-- set music volume to full|mute|up|down
-- set music volume to {number} percent
-- get [{number}] own|featured playlists
-- play own|featured playlist {number}
-- play this song|album|artist|playlist
-### Dialogs
-- play following song|album|artist|playlist
-  - {name to play}
-- set music device by name
-  - {name from a device}
+- [go] (back|skip|pause|pass|resume|stop) [(a track|the music)]
+- set [spotify|music] volume [to|on] (full|max|mute|up|down)
+- play some music
+- (set [music] volume [to] |spotify) `{amyinteger}` percent
+- (set|change) (spotify|music) device [to `{amyinteger}`]
+  - [device] `{amyinteger}`
+- [spotify] play (own|featured) playlist [`{amyinteger}`] 
+  - (own|featured) playlist
+  - [playlist] `{amyinteger}`
+- play this (track|playlist|album|song|artist) [`{name}`]
+- play (a|the|following) (track|playlist|album|song|artist)
+  - `{name}`
+- set (spotify|music) device by name
+  - [to device] `{devicename}`
 
 ## Systemtime
 - [what|tell me the] time [is it]
 - [what|tell me] [is] [the] (date|day) [is] [today]
 - [what|tell me the] year [do we have|is it|are we living in]
-### Dialogs
-- [what] (week day|day [of the] week) [do we have|is|was] [the] [{date}]
-  - {date}
-- How many days [have passed] (until|since) [the {date}]
-  - {date}
+- [what|tell me the] (week day|day [of the] week) [do we have|is|was] [the] [`{amydate}`]
+  - `{amydate}`
+- [How many] days [have passed] (until|since) [the `{amydate}`]
+  - `{amydate}`
 
 ## Timer
 - get all timers
