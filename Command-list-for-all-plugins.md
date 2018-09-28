@@ -146,4 +146,4 @@ This page show nearly all plugin speech commands. For more details look in the r
 - [(will|is) it (gonna|going to)] rain [(at|in) `{locationname}`] (today|tomorrow|on the weekend)
 - (set|change) weather location [to `{weatherlocation}`]
   - [to] [location] `{weatherlocation}`
--[whats|what (is|s)|how is] [the] weather [like] in `{locationname}`
+- [whats|what (is|s)|how is] [the] weather [like] in `{locationname}`
