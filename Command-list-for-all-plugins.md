@@ -1,6 +1,6 @@
 This page show nearly all plugin speech commands. For more details look in the respective plugin wiki article  
 
-## Alarm
+## Alarmclock
 - get all alarms
 - get alarm {number}
 - (set|create) (alarm) [(at|for|on) {time}] [{day}]
@@ -32,6 +32,10 @@ This page show nearly all plugin speech commands. For more details look in the r
   - {selection} can be "all" or a certain amount as number
 - disconnect from mail
 
+## Example
+
+## Mensa
+
 ## Navigation
 - when i have to go from {start} to {end} by {car|public transport|bike} at {date|time}
 - best transport from {start} to {end} at {date|time}
@@ -51,6 +55,8 @@ This page show nearly all plugin speech commands. For more details look in the r
   - [to] {end}
   - [by] {car|public transport|bike} 
   - [at] {date|time}
+
+## Social
 
 ## Spotify  
 - get music devices
@@ -90,3 +96,7 @@ This page show nearly all plugin speech commands. For more details look in the r
 - pause timer {number}
 - (resume|reactivate) timer {number}
 - when (does|is) timer {number} (ringing|ring)
+
+## Tosca
+
+## Weather
