@@ -60,3 +60,8 @@ class MyService implements SimpleServiceAPI {
 ## `@PostConstruct`
 The `@PostConstruct`-Annotation declares a method that should be executed to initialize the Service.
 The method is called after all dependencies are injected and before any other method is called.
+
+## `@PreDestroy`
+The `@PreDestroy`-Annotation declares a method that free resources and removes all references to this Service form the system.
+The method is called after the DI decided that the Service is not needed anymore.
+It is called before all dependencies are removed and is the last method called on this Service.
