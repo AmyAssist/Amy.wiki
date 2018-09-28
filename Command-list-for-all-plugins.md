@@ -16,7 +16,7 @@ This page show nearly all plugin speech commands. For more details look in the r
   - {number} [events|appointments]
 - [which|what|do i have] [any] [is in my] (calendar|events|appointments) [do i have] [at] [{date}]
   - {date}
-- [create|make] new [{allday}] (event|appointment) [from [the] {start}] [(to|until) [the] {end}] [with {remindertype} [notification]] [[at] {remindertime} [earlier]] [(named|called) {title}]
+- [create|make] new [{allday}] (event|appointment) [from [the] {start}] [(to|until) [the] {end}] [with {remindertype} [notification]] [ [at] {remindertime} [earlier] ] [(named|called) {title}]
   - {title}
   - (yes|true|no|false)
   - [at] [the] {startdate} [at {starttime}]
