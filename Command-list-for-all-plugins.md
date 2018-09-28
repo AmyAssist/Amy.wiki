@@ -50,7 +50,7 @@ This page show nearly all plugin speech commands. For more details look in the r
 
 `{time} = ({amytime}|{amydatetime})`
 
-`{start} & {end} = you can either use addresses from the location registry with their tag or say a location`
+`{start} & {end} = tag from location registry or an address`
 
 - when [do] i have to (go|leave) [by `{mode}`]
   - [from] `{start}`
@@ -74,6 +74,21 @@ This page show nearly all plugin speech commands. For more details look in the r
 - [route] from `{start}` to `{end}` by `{mode}` [[at]`{time}`]
 
 ## Social
+- (hello|hi|good (morning|evening|day)) [amy]
+- (i am | my name is) `{name}`
+- (what|whats) (is|s) your name
+- ((what|whats) (is|s) (up|going on)|whatsapp)
+- how (are you [feeling]| do you [feel])
+- (what (can|may) i ask you [about] | help [me]) [[with] [the plugin] `{pluginname}`]
+- (what plugins are installed | (tell me about your [installed] | installed) plugins)
+- tell me about `{plugin}`
+  - [about] `{plugin}`
+- ((tell me|say) (a joke|something funny)|make me laugh)
+- what [does] the fox say
+- valar morghulis
+- what do your (elfeyes|elf eyes) see
+- (1|one) does not simply
+- (say|repeat) `{phrase}`
 
 ## Spotify  
 - get music devices
