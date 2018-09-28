@@ -86,7 +86,6 @@ This page show nearly all plugin speech commands. For more details look in the r
 - (what (can|may) i ask you [about] | help [me]) [[with] [the plugin] `{pluginname}`]
 - (what plugins are installed | (tell me about your [installed] | installed) plugins)
 - tell me about `{plugin}`
-  - [about] `{plugin}`
 - ((tell me|say) (a joke|something funny)|make me laugh)
 - what [does] the fox say
 - valar morghulis
