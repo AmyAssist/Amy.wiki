@@ -65,7 +65,7 @@ public class Example {
 	private MyService service;
 
 	@Subscription("smarthome/+/+/music/play")
-	public void playMusic(String message, String topic) {
+	public void playMusic(String message, TopicName topic) {
 		...
 		if (room.equals("all")) {
 			this.service.play();
@@ -74,7 +74,7 @@ public class Example {
 	}
 	
 	@Subscription("user/+/mails")
-	public void notification(String message, String topic) {
+	public void notification(String message, TopicName topic) {
 	
 	...
 	}
