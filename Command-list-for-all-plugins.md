@@ -25,6 +25,13 @@ This page show nearly all plugin speech commands. For more details look in the r
   - [via|as] (email|popup)
   - {remindertimevalue} (minutes|min|hours|days)
 
+## E-Mail
+- [do i have|are there] new [{important}] (messages|mails)
+- how many [new] [{important}] (messages|mails|miles) [do i have]
+- read ({selection}) [{important}] (messages|mails)
+  - {selection} can be "all" or a certain amount as number
+- disconnect from mail
+
 ## Navigation
 - when i have to go from {start} to {end} by {car|public transport|bike} at {date|time}
 - best transport from {start} to {end} at {date|time}
