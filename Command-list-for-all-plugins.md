@@ -1,21 +1,22 @@
 This page show nearly all plugin speech commands. For more details look in the respective plugin wiki article  
 
 ## Alarmclock
-- get all alarms
-- get alarm {number}
-- (set|create) (alarm) [(at|for|on) {time}] [{day}]
-- delete all alarms
+- [set|create] [an|a|new] alarm [(at|for|on) {time}] [today|tomorrow]
+  - [(at|for|on)] {time}
+- (delete|reset) all alarms
 - delete alarm {number}
 - deactivate alarm {number}
 - activate alarm {number}
-- edit alarm {number} to {time} [{day}]
+- (get|read) alarm [number] {number}
+- get all alarms
+- edit alarm {number} to {time} [today|tomorrow]
 
 ## Calendar
-- [which|what|do i have] [any] (events|appointments) [do i have] [at] [{date}]
+- [what (is|are)] my next [{number}] (events|appointments)
+  - {number} [events|appointments]
+- [which|what|do i have] [any] [is in my] (calendar|events|appointments) [do i have] [at] [{date}]
   - {date}
-- what (is|are) my next [{number}] event
-  - {number} [event]
-- [create|make] new [{allday}] (event|appointment) [from [the] {startdate} [at {starttime}]] [(to|until) [the] {enddate} [at {endtime}]] [with {remindertype} [notification]] [[at ]{remindertime}[ earlier]] [(named|called) {title}]
+- [create|make] new [{allday}] (event|appointment) [from [the] {start}] [(to|until) [the] {end}] [with {remindertype} [notification]] [[at] {remindertime} [earlier]] [(named|called) {title}]
   - {title}
   - (yes|true|no|false)
   - [at] [the] {startdate} [at {starttime}]
@@ -23,7 +24,7 @@ This page show nearly all plugin speech commands. For more details look in the r
   - {description}
   - {location}
   - [via|as] (email|popup)
-  - {remindertimevalue} (minutes|min|hours|days)
+  - {amyinteger} (minutes|min|hours|days)
 
 ## E-Mail
 - [do i have|are there] new [{important}] (messages|mails)
