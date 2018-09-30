@@ -10,6 +10,7 @@ For `{amyinteger}, {amydate}, {amydatetime} and {amytime}` see [dialog system](h
 - (delete|reset) all alarms
 - delete alarm `{amyinteger}`
 - (stop|deactivate) alarm `{amyinteger}`
+- stop alarm
 - activate alarm `{amyinteger}`
 - (get|read) alarm [number] `{amyinteger}`
 - get all alarms
@@ -18,15 +19,17 @@ For `{amyinteger}, {amydate}, {amydatetime} and {amytime}` see [dialog system](h
 ## [Calendar](https://github.com/AmyAssist/Amy/wiki/Calendar-Plugin)
 `{start} & {end} = {amydate}|{amydatetime}`
 
-`{description} & {location} = * `
+`{description} & {location} & {title} = * `
+
+`{allday} = (yes|true|no|false)`
 
 - [what (is|are)] my next [`{amyinteger}`] (events|appointments)
   - `{amyinteger}` [events|appointments]
 - [which|what|do i have] [any] [is in my] (calendar|events|appointments) [do i have] [at] [`{amydate}`]
   - `{amydate}`
-- [create|make] new [{allday}] (event|appointment) [from [the] `{start}`] [(to|until) [the] `{end}`] [with (email|popup) [notification]] [ [at] `{amyinteger}` (minutes|min|hours|days) [earlier] ] [(named|called) {title}]
-  - {title}
-  - (yes|true|no|false)
+- [create|make] new [`{allday}`] (event|appointment) [from [the] `{start}`] [(to|until) [the] `{end}`] [with (email|popup) [notification]] [ [at] `{amyinteger}` (minutes|min|hours|days) [earlier] ] [(named|called) `{title}`]
+  - `{title}`
+  - `{allday}`
   - [at] [the] `{start}`
   - [at] [the] `{end}`
   - `{description}`
