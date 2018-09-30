@@ -2,6 +2,8 @@ This page show nearly all plugin speech commands. For more details look in the r
 
 For `{amyinteger}, {amydate}, {amydatetime} and {amytime}` see [dialog system](https://github.com/AmyAssist/Amy/wiki/Dialog-system).
 
+[Alarmclock](#alarmclock), [Calendar](#calendar), [E-mail](#e-mail), [Example](#example), [Mensa](#mensa), [Navigation](#navigation), [Social](#social), [Spotify](#spotify), [Systemtime](#systemtime), [Timer](#timer), [Tosca](#tosca) and [Weather](#weather).
+
 ## [Alarmclock](https://github.com/AmyAssist/Amy/wiki/Alarm-Clock-Plugin)
 - [set|create] [an|a|new] alarm [(at|for|on) `{amytime}`] [today|tomorrow]
   - [at|for|on] `{amytime}`
