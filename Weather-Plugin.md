@@ -32,7 +32,8 @@ The informations given include the temperature maximum and minimum as well as th
 There are two commands for Amy to get the rain propability:
 * `[(will|is) it (gonna|going to)] rain (today|tomorrow|on the weekend) [(at|in) {locationname}]`
 * `[(will|is) it (gonna|going to)] rain [(at|in) {locationname}] (today|tomorrow|on the weekend)`
-The information given include the rain probability for your requested location.
+
+The information given include the rain probability for your request.
 
 ## Weather in <location name>
 This command reads the current weather at almost any location on earth. The full grammar is:
