@@ -30,8 +30,8 @@ The informations given include the temperature maximum and minimum as well as th
 
 ### Ask if it will rain
 There are two commands for Amy to get the rain propability:
-* [(will|is) it (gonna|going to)] rain (today|tomorrow|on the weekend) [(at|in) {locationname}]
-* [(will|is) it (gonna|going to)] rain [(at|in) {locationname}] (today|tomorrow|on the weekend)
+* `[(will|is) it (gonna|going to)] rain (today|tomorrow|on the weekend) [(at|in) {locationname}]`
+* `[(will|is) it (gonna|going to)] rain [(at|in) {locationname}] (today|tomorrow|on the weekend)`
 The information given include the rain probability for your requested location.
 
 ## Weather in <location name>
