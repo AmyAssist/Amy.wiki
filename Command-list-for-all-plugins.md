@@ -103,7 +103,6 @@ For `{amyinteger}, {amydate}, {amydatetime} and {amytime}` see [dialog system](h
 - play some music
 - [go] (back|skip|pause|pass|resume|stop) [(a track|the music)]
 - set [spotify|music] volume [to|on] (full|max|mute|up|down)
-- play some music
 - (set [music] volume [to] |spotify) `{amyinteger}` percent
 - (set|change) (spotify|music) device [to `{amyinteger}`]
   - [device] `{amyinteger}`
