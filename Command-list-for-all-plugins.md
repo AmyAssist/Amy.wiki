@@ -7,7 +7,7 @@ For `{amyinteger}, {amydate}, {amydatetime} and {amytime}` see [dialog system](h
   - [at|for|on] `{amytime}`
 - (delete|reset) all alarms
 - delete alarm `{amyinteger}`
-- deactivate alarm `{amyinteger}`
+- (stop|deactivate) alarm `{amyinteger}`
 - activate alarm `{amyinteger}`
 - (get|read) alarm [number] `{amyinteger}`
 - get all alarms
@@ -129,7 +129,7 @@ For `{amyinteger}, {amydate}, {amydatetime} and {amytime}` see [dialog system](h
 - pause timer `{amyinteger}`
 - (resume|reactivate) timer `{amyinteger}`
 - delete all timers
-- delete timer `{amyinteger}`
+- (delete|stop) timer `{amyinteger}`
 - get timer `{amyinteger}`
 - get all timers
 - when (does|is) timer `{amyinteger}` (ringing|ring)
