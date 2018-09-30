@@ -41,7 +41,7 @@ For `{amyinteger}, {amydate}, {amydatetime} and {amytime}` see [dialog system](h
 - how many [new] [important] (messages|mails|miles) [do i have]
 - (read|get) (all|`{amyinteger}`) [important] (messages|mails)
 
-## Example
+## [Example and Hello World](https://github.com/AmyAssist/Amy/wiki/Example-and-Hello-World-Plugin)
 - say hello
 - repeat (hello|good morning|something) [`{amyinteger}` times]
   - {amyinteger} times
@@ -50,7 +50,7 @@ For `{amyinteger}, {amydate}, {amydatetime} and {amytime}` see [dialog system](h
 - test location registry
 - test custom registry
 
-## [Mensa](https://github.com/AmyAssist/Amy/wiki/Example-and-Hello-World-Plugin)
+## Mensa
 - ([tell me] what [s|is|does] (the mensa offer|for (lunch|dinner))|i wonder if i will eat) [`{amydate}`]
 
 ## [Navigation](https://github.com/AmyAssist/Amy/wiki/Navigation-Plugin)
