@@ -50,7 +50,7 @@ For `{amyinteger}, {amydate}, {amydatetime} and {amytime}` see [dialog system](h
 - test location registry
 - test custom registry
 
-## Mensa
+## [Mensa](https://github.com/AmyAssist/Amy/wiki/Example-and-Hello-World-Plugin)
 - ([tell me] what [s|is|does] (the mensa offer|for (lunch|dinner))|i wonder if i will eat) [`{amydate}`]
 
 ## [Navigation](https://github.com/AmyAssist/Amy/wiki/Navigation-Plugin)
