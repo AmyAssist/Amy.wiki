@@ -111,8 +111,7 @@ For `{amyinteger}, {amydate}, {amydatetime} and {amytime}` see [dialog system](h
 - [spotify] play (own|featured) playlist [`{amyinteger}`] 
   - (own|featured) playlist
   - [playlist] `{amyinteger}`
-- play this (track|playlist|album|song|artist) [`{name}`]
-- play (a|the|following) (track|playlist|album|song|artist)
+- play (a|the|this|following) (track|playlist|album|song|artist) [`{name}`]
   - `{name}`
 - set (spotify|music) device by name
   - [to device] `{devicename}`
