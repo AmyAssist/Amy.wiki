@@ -121,14 +121,28 @@ This is how the build config looks like in the `amy-plugin` pom.
 				<outputDirectory>build</outputDirectory>
 			</configuration>
 		</plugin>
+		<plugin>
+			<groupId>org.apache.maven.plugins</groupId>
+			<artifactId>maven-clean-plugin</artifactId>
+			<version>2.4.1</version>
+			<configuration>
+				<followSymLinks>false</followSymLinks>
+				<filesets>
+					<fileset>
+						<directory>${project.basedir}/build</directory>
+					</fileset>
+				</filesets>
+			</configuration>
+		</plugin>
 	</plugins>
 	<finalName>${project.artifactId}</finalName>
 </build>
 ```
-There are two plugins `maven-shade-plugin` and `maven-jar-plugin`.
-The `maven-shade-plugin` plugin bundels all dependencies and DDs into a jar.
-It also adds Metadata to the Manifest so the plugin can be loaded by amy.
-The `maven-jar-plugin` moves the jar to the build directory were it then can be executed.
+There are three plugins `maven-shade-plugin`, `maven-jar-plugin` and `maven-clean-plugin`.
+The `maven-shade-plugin` bundles all dependencies and DDs into a jar.
+It also adds Metadata to the Manifest so the plugin can be loaded by Amy.
+The `maven-jar-plugin` moves the jar to the `build/` directory were it then can be executed.
+The `maven-clean-plugin` deletes the `build/` directory.
 
 So the easiest way to setup your plugin pom is to copy this plugin configuration to your pom.
 
