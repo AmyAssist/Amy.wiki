@@ -145,7 +145,7 @@ The `maven-jar-plugin` moves the jar to the `build/` directory were it then can 
 The `maven-clean-plugin` deletes the `build/` directory.
 
 So the easiest way to setup your plugin pom is to copy this plugin configuration to your pom.
-
+You may have to set the Java version for details see [Setting the Java Compiler](https://maven.apache.org/plugins/maven-compiler-plugin/examples/set-compiler-source-and-target.html). Note: [supported Java Version](https://github.com/AmyAssist/Amy/wiki#building)
 ### Run/Debug the plugin
 The plugin does not contain the main method.
 The main Method is included in the Amy Application Server, in our case `de.unistuttgart.iaas.amyassist.amy.core.Main`.
