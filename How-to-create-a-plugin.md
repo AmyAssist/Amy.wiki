@@ -150,7 +150,7 @@ You may have to set the Java version for details see [Setting the Java Compiler]
 The plugin does not contain the main method.
 The main Method is included in the Amy Application Server, in our case `de.unistuttgart.iaas.amyassist.amy.core.Main`.
 So to run the plugin we must start the Amy Application Server and tell them to load the plugin.
-The Amy Application Server is currently not available prebuild, so you must bild it.
+The Amy Application Server is currently not available pre built, so you must build it.
 Run `mvn install` in the Amy repo.
 This will create `amy-master-node/target/amy-master-node.jar`.
 Copy the file to a persistent location.
