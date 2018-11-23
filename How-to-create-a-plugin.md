@@ -79,6 +79,7 @@ This is how the build config looks like in the `amy-plugin` pom.
 						<goal>shade</goal>
 					</goals>
 					<configuration>
+						<outputFile>build/${project.artifactId}.jar</outputFile>
 						<transformers>
 							<transformer
 								implementation="org.apache.maven.plugins.shade.resource.ManifestResourceTransformer">
@@ -115,14 +116,6 @@ This is how the build config looks like in the `amy-plugin` pom.
 		</plugin>
 		<plugin>
 			<groupId>org.apache.maven.plugins</groupId>
-			<artifactId>maven-jar-plugin</artifactId>
-			<version>2.3.1</version>
-			<configuration>
-				<outputDirectory>build</outputDirectory>
-			</configuration>
-		</plugin>
-		<plugin>
-			<groupId>org.apache.maven.plugins</groupId>
 			<artifactId>maven-clean-plugin</artifactId>
 			<version>2.4.1</version>
 			<configuration>
@@ -135,7 +128,6 @@ This is how the build config looks like in the `amy-plugin` pom.
 			</configuration>
 		</plugin>
 	</plugins>
-	<finalName>${project.artifactId}</finalName>
 </build>
 ```
 There are three plugins `maven-shade-plugin`, `maven-jar-plugin` and `maven-clean-plugin`.
