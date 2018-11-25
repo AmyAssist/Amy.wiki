@@ -9,7 +9,7 @@ The communication between all Nodes is done with MQTT.
 # Software
 ![Logical architecture Diagram](https://raw.githubusercontent.com/wiki/AmyAssist/Amy/architecture.png)
 
-The Core creates the Service Container and deploys common [services](https://github.com/AmyAssist/Amy/wiki/Core#services), additionally all Services from the Deployment descriptor `META-INF/de.unistuttgart.iaas.amyassist.amy.core.di.Services` on the classpath are deployed.
+The Core creates the Service Container and deploys common [services](https://github.com/AmyAssist/Amy/wiki/Core#services), additionally all Services from the Deployment descriptor `META-INF/io.github.amyassist.amy.core.di.Services` on the classpath are deployed.
 This Services can come from other jars on the classpath or from classes that was packed into the main jar.
 
 After that the plugins are loaded.

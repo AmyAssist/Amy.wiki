@@ -6,12 +6,12 @@ Location: resource folder of the plugin
 <?xml version="1.0" encoding="utf-8"?>
 <AmyInteractionModel>
 	<Intent
-		ref="de.unistuttgart.iaas.amyassist.amy.plugin.spotify.SpotifySpeech.getCurrentSong">
+		ref="io.github.amyassist.amy.plugin.spotify.SpotifySpeech.getCurrentSong">
 		<gram> get current [playing] (song|track) </gram>
 	</Intent>
 
 	<Intent
-		ref="de.unistuttgart.iaas.amyassist.amy.plugin.spotify.SpotifySpeech.getPlaylists">
+		ref="io.github.amyassist.amy.plugin.spotify.SpotifySpeech.getPlaylists">
 		<gram> get [{number}] [{type}] playlists </gram>
 		<EntityTemplates>
 			<EntityTemplate id="type" required="true">
@@ -29,7 +29,7 @@ Location: resource folder of the plugin
 	</Intent>
 
 	<Intent
-		ref="de.unistuttgart.iaas.amyassist.amy.plugin.spotify.SpotifySpeech.control">
+		ref="io.github.amyassist.amy.plugin.spotify.SpotifySpeech.control">
 		<gram>[go] {type} [(a track|the music)]</gram>
 		<EntityTemplates>
 			<EntityTemplate id="type" required="true">
@@ -39,7 +39,7 @@ Location: resource folder of the plugin
 	</Intent>
 
         <Intent
-		ref="de.unistuttgart.iaas.amyassist.amy.plugin.spotify.SpotifySpeech.searchASong">
+		ref="io.github.amyassist.amy.plugin.spotify.SpotifySpeech.searchASong">
 		<gram>play this song {name}</gram>
 		<EntityTemplates>
 			<EntityTemplate id="name" required="true">
@@ -49,7 +49,7 @@ Location: resource folder of the plugin
 	</Intent>
 
 	<Intent
-		ref="de.unistuttgart.iaas.amyassist.amy.plugin.spotify.SpotifySpeech.volumePercent">
+		ref="io.github.amyassist.amy.plugin.spotify.SpotifySpeech.volumePercent">
 		<gram> (set [music] volume [to] |spotify) {volume} percent
 		</gram>
 		<EntityTemplates>
@@ -60,7 +60,7 @@ Location: resource folder of the plugin
 	</Intent>
 
 	<Intent
-		ref="de.unistuttgart.iaas.amyassist.amy.plugin.spotify.SpotifySpeech.setDeviceName">
+		ref="io.github.amyassist.amy.plugin.spotify.SpotifySpeech.setDeviceName">
 		<gram> set (spotify|music) device by name</gram>
 		<EntityTemplates>
 			<EntityTemplate id="devicename" required="true">
@@ -162,7 +162,7 @@ public class SpotifySpeech {
 }
 ````
 # Natlang Meta file
-File name: `de.unistuttgart.iaas.amyassist.amy-plugin-spotify.natlangMeta`
+File name: `io.github.amyassist.amy-plugin-spotify.natlangMeta`
 Location:`resources/META-INF`
 ````
 .aims:

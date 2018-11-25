@@ -13,7 +13,7 @@ The link has following structure: `http://localhost:8888/?code=CODE&state=...` P
 
 ### How to create a config file
 For this plugin you need a client secret and client id from an spotify developer accont. For more infos see [here](https://developer.spotify.com/documentation/general/guides/app-settings/). Put this keys in a text file is described as follows:  
-create a new text file in Amy\config` with the name `de.unistuttgart.iaas.amyassist.amy-plugin-spotify.properties`. Open the file with a text editor and put following text in the file:  
+create a new text file in Amy\config` with the name `io.github.amyassist.amy-plugin-spotify.properties`. Open the file with a text editor and put following text in the file:  
 ````
 spotify_clientId=YOUR-ID
 spotify_clientSecret=YOUR-SECRET

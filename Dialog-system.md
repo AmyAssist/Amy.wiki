@@ -20,10 +20,10 @@ A intent consists of:
     * a grammar to match the input. This is a separate grammar object and has no relation to intent grammar. (required)
     * a query text to output in some way. (required)
 
-A full example [you can see here](https://github.com/AmyAssist/Amy/wiki/Example-for-a-dialog-xml-with-usage-in-Java) 
+A full example [you can see here](https://github.com/AmyAssist/Amy/wiki/Example-for-a-dialog-xml-with-usage-in-Java)
 
 ### natlangMeta XML
-this file must be in this folder: `src\main\resources\META-INF` of the plugin and has the following name schema: `de.unistuttgart.iaas.amyassist.PLUGINNAME.natlangMeta`  
+this file must be in this folder: `src\main\resources\META-INF` of the plugin and has the following name schema: `io.github.amyassist.PLUGINNAME.natlangMeta`
 This file must contain all speech aim.xml file names. This is necessary for the dialog system to find the dialog xmls.
 The file has following structer:
 ````

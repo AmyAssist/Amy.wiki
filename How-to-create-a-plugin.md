@@ -15,7 +15,7 @@ The basic pom of a plugin looks like this:
             <name>insert name here</name>
             <description>Description here</description>
             <parent>
-                    <groupId>de.unistuttgart.iaas.amyassist</groupId>
+                    <groupId>io.github.amyassist</groupId>
                     <artifactId>amy-plugin-internal-preset</artifactId>
                     <version>current amy version here</version>
                     <relativePath>../plugin-internal-preset.xml</relativePath>
@@ -51,7 +51,7 @@ So the basic pom of your plugin looks like this:
         <name>insert name here</name>
         <description>Description here</description>
         <parent>
-                <groupId>de.unistuttgart.iaas.amyassist</groupId>
+                <groupId>io.github.amyassist</groupId>
                 <artifactId>amy-plugin</artifactId>
                 <version>current amy version here</version>
         </parent>
@@ -95,7 +95,7 @@ This is how the build config looks like in the `amy-plugin` pom.
 							</transformer>
 							<transformer
 								implementation="org.apache.maven.plugins.shade.resource.AppendingTransformer">
-								<resource>META-INF/de.unistuttgart.iaas.amyassist.amy.core.di.Services</resource>
+								<resource>META-INF/io.github.amyassist.amy.core.di.Services</resource>
 							</transformer>
 							<transformer
 								implementation="org.apache.maven.plugins.shade.resource.AppendingTransformer">
@@ -107,7 +107,7 @@ This is how the build config looks like in the `amy-plugin` pom.
 							</transformer>
 							<transformer
 								implementation="org.apache.maven.plugins.shade.resource.AppendingTransformer">
-								<resource>META-INF/de.unistuttgart.iaas.amyassist.amy.core.console.Console</resource>
+								<resource>META-INF/io.github.amyassist.amy.core.console.Console</resource>
 							</transformer>
 						</transformers>
 					</configuration>
@@ -140,7 +140,7 @@ So the easiest way to setup your plugin pom is to copy this plugin configuration
 You may have to set the Java version for details see [Setting the Java Compiler](https://maven.apache.org/plugins/maven-compiler-plugin/examples/set-compiler-source-and-target.html). Note: [[supported Java Version|Home#building]]
 ### Run/Debug the plugin
 The plugin does not contain the main method.
-The main Method is included in the Amy Application Server, in our case `de.unistuttgart.iaas.amyassist.amy.core.Main`.
+The main Method is included in the Amy Application Server, in our case `io.github.amyassist.amy.core.Main`.
 So to run the plugin we must start the Amy Application Server and tell them to load the plugin.
 The Amy Application Server is currently not available pre built, so you must build it.
 Run `mvn install` in the Amy repo.
@@ -148,7 +148,7 @@ This will create `amy-master-node/target/amy-master-node.jar`.
 Copy the file to a persistent location.
 #### Eclipse Setup
 1. Create a new Run Configuration
-2. set the Main class to `de.unistuttgart.iaas.amyassist.amy.core.Main`
+2. set the Main class to `io.github.amyassist.amy.core.Main`
 3. add the Amy Application Server jar to the classpath of the Run configuration
 4. create the config file `.dev/config/plugin.config.properties` with the content
    ```
@@ -176,5 +176,5 @@ optional components:
 the service class is not only used internally in your plugin it can be used by other plugins.
 It's best practice to create an interface of the service.
 Take note of the possible Annotations needed for Dependency Injection. [[Annotations Wiki Article|Annotations]]  
-A complete example can  be found [here](https://github.com/AmyAssist/Amy/tree/dev/plugins/example/src/main/java/de/unistuttgart/iaas/amyassist/amy/plugin/example)
+A complete example can  be found [here](https://github.com/AmyAssist/Amy/tree/dev/plugins/example/src/main/java/io/github/amyassist/amy/plugin/example)
 

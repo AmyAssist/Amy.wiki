@@ -14,7 +14,7 @@ The project has various helper scripts located in [scripts](https://github.com/A
 Type: `bash`  
 Code: [scripts/fixSingleFileComment.sh](https://github.com/AmyAssist/Amy/blob/dev/scripts/fixSingleFileComment.sh)
 ### Description
-This script replaces the file comment of the given file with the correct file comment. The correct file comment is stored in [`correctFileComment.txt`](https://github.com/AmyAssist/Amy/blob/dev/scripts/correctFileComment.txt). The scripts overwrites everything before the string `package de.unistuttgart.iaas.amyassist.amy`
+This script replaces the file comment of the given file with the correct file comment. The correct file comment is stored in [`correctFileComment.txt`](https://github.com/AmyAssist/Amy/blob/dev/scripts/correctFileComment.txt). The scripts overwrites everything before the string `package io.github.amyassist.amy`
 ### Requirements
 The file [`correctFileComment.txt`](https://github.com/AmyAssist/Amy/blob/dev/scripts/correctFileComment.txt) exists.
 ### Parameters

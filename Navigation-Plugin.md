@@ -5,7 +5,7 @@ The first function is to [calculate the time](https://github.com/AmyAssist/Amy/w
 
 ## How to setup
 For this plugin you need a valid Google API key. Put this key in a text file is described as follows:  
-create a new text file in `Amy\config` with the name `de.unistuttgart.iaas.amyassist.amy-plugin-navigation.properties`. Open the file with a text editor and put following text in the file:  
+create a new text file in `Amy\config` with the name `io.github.amyassist.amy-plugin-navigation.properties`. Open the file with a text editor and put following text in the file:  
 ````
 GOOGLE_API_KEY=YOUR-KEY
 ````

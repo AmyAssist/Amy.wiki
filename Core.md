@@ -17,15 +17,15 @@ The core contains a few major sub categories:
 
 ## Services
 All services must be deployed with a deployment descriptor.
-This is a file in the jar `META-INF/de.unistuttgart.iaas.amyassist.amy.core.di.Services` in this file the full name of the Service must be added in a single line.
-Each maven project can have it's own `META-INF/de.unistuttgart.iaas.amyassist.amy.core.di.Services` file.
+This is a file in the jar `META-INF/io.github.amyassist.amy.core.di.Services` in this file the full name of the Service must be added in a single line.
+Each maven project can have it's own `META-INF/io.github.amyassist.amy.core.di.Services` file.
 They will be combined at build time or available on the classpath (in case of eclipse).
 This is done with the `maven-shade-plugin` [transformers](https://maven.apache.org/plugins/maven-shade-plugin/examples/resource-transformers.html).
 
-**TL;TR** as Service developer add the full name of the service class to `META-INF/de.unistuttgart.iaas.amyassist.amy.core.di.Services`
+**TL;TR** as Service developer add the full name of the service class to `META-INF/io.github.amyassist.amy.core.di.Services`
 
 List of Services provided by the core and can be used by other Services:
-* [Environment](https://github.com/AmyAssist/Amy/blob/dev/api/src/main/java/de/unistuttgart/iaas/amyassist/amy/core/io/Environment.java)
-* [ConfigurationManager](https://github.com/AmyAssist/Amy/blob/dev/api/src/main/java/de/unistuttgart/iaas/amyassist/amy/core/configuration/ConfigurationManager.java)
-* [ConfigurationLoader](https://github.com/AmyAssist/Amy/blob/dev/api/src/main/java/de/unistuttgart/iaas/amyassist/amy/core/configuration/ConfigurationLoader.java)
+* [Environment](https://github.com/AmyAssist/Amy/blob/dev/api/src/main/java/io/github/amyassist/amy/core/io/Environment.java)
+* [ConfigurationManager](https://github.com/AmyAssist/Amy/blob/dev/api/src/main/java/io/github/amyassist/amy/core/configuration/ConfigurationManager.java)
+* [ConfigurationLoader](https://github.com/AmyAssist/Amy/blob/dev/api/src/main/java/io/github/amyassist/amy/core/configuration/ConfigurationLoader.java)
 * [Logger](https://github.com/AmyAssist/Amy/wiki/Logger)

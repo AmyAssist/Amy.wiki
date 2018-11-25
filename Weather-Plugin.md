@@ -6,7 +6,7 @@ This feature is also available in our [web app](https://github.com/AmyAssist/Amy
 ## How to setup
 For this plugin you will need an account on [Dark Sky](https://darksky.net/dev) to get an API:
 1. Go to [Console](https://darksky.net/dev/account) and copy your Secret Key.
-2. Create a new file called `de.unistuttgart.iaas.amyassist.amy-plugin-weather.properties`, write `DARKSKY_API_SECRET=` then paste what you have copied before.
+2. Create a new file called `io.github.amyassist.amy-plugin-weather.properties`, write `DARKSKY_API_SECRET=` then paste what you have copied before.
 3. Save this file in `Amy/config`.
 
 ## Plugin features
