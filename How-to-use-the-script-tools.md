@@ -5,9 +5,10 @@ The project has various helper scripts located in [scripts](https://github.com/A
 | -------------- | --------------------- | ----- |
 | [fixSingleFileComment](#fixsinglefilecomment) | Replaces the file comment of the given file with the contents of `correctFileComment.txt` | bash |
 | [fixAllFileComments](#fixallfilecomments) | Searches all java files in the project directory and runs [fixSingleFileComment](#fixsinglefilecomment) on them | bash |
-| [distributeEclipseSettings](#distributeeclipsesettings) | Copies all supplied files into all `.settings` directorys in the project. | bash |
+| [distributeEclipseSettings](#distributeeclipsesettings) | Copies all supplied files into all `.settings` directories in the project. | bash |
 | [deployGH-Pages](#deploygh-pages) | Does the necessary steps to generate the content for the github pages after a commit. | bash |
 | [deployDocker](#deploydocker) | Tags the docker image named amy-master-node with the correct name and pushes it to the docker hub. | bash |
+| [before_deployMaven](#before_deployMaven) | Setup the gpg signing key for the release deploy to the maven repo. | bash |
 | [systemtest](#systemtest) | Runs a systemtest with the help of docker. | bash |
 
 # fixSingleFileComment
@@ -59,6 +60,16 @@ This script deploys the already built docker container to the docker hub.
 For that it first tags the container named `amy-master-node` as `amyassist/amy:dev` and then pushes it to the docker hub.
 ### Requirements
 A docker engine, a built container named `amy-master-node` and the variables `$DOCKER_PASSWORD` and `$DOCKER_USERNAME` set appropriately.
+### Parameters
+No parameter.
+
+# before_deployMaven
+Type: `bash`  
+Code: [scripts/before_deployMaven.sh](https://github.com/AmyAssist/Amy/blob/dev/scripts/before_deployMaven.sh)
+### Description
+Decrypt the signing key and import it in gpg.
+### Requirements
+The variables `$encrypted_12c8071d2874_iv` and `$encrypted_12c8071d2874_key` set by travis and the encrypted file `scripts/codesigning.asc.enc`.
 ### Parameters
 No parameter.
 
