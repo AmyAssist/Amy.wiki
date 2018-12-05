@@ -8,7 +8,7 @@ Travis is configured with `.travis.yml`, the [configuration file](https://github
 We use the [GitHub integration](https://github.com/marketplace/travis-ci) of Travis to trigger the Pipeline for **pushes**, **Pull Requests** and **tags**.
 
 ## Pipeline
-There are 4 different Pipelines [Release](#Release), [dev](#dev), [Pull Request](#Pull-Request) and [default](#Default).
+There are 4 different Pipelines [Release](#Release), [Dev](#Dev), [Pull Request](#Pull-Request) and [Default](#Default).
 This Pipelines gets triggert on different events in GitHub.
 
 ### Release
