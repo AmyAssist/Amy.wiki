@@ -4,6 +4,7 @@
  - [[Core|Core]]
  - [[Architecture|Architecture]]
  - [[Dependency injection|Dependency-Injection-(DI)]]
+ - [[Plugin Manager|PluginManager]]
  - [[Http server|HTTP-Server]]
  - [[Annotations|Annotations]]
  - [[Message Hub|Message-Hub]]
@@ -26,5 +27,10 @@
 
 ## How To's
  - [[How to create a plugin|How-to-create-a-plugin]]
+
+## internal
+ - [[How to create a plugin|How-to-create-a-plugin]]
  - [[How to test|How-to-Test]]
  - [[How to use the script tools|How-to-use-the-script-tools]]
+ - [[CI Pipeline||CI-Pipeline]]
+ - [[Issues|Issues]]
