@@ -19,7 +19,7 @@ This Pipelines gets triggert on different events in GitHub.
 **Description**:
 The Release Pipeline runs for a new releases of Amy(new version, not `-SNAPSHOT`).
 It is triggert by tagging the commit with the new version, e.g. `git tag v1.0.0`.
-The Pipeline is will then build the hole project and deploy it to maven.
+This Pipeline build the hole project and deploy it to maven central.
 Also the fat jars of the master node and the plugins are uploaded to a [GitHub Release](https://github.com/AmyAssist/Amy/releases).
 
 ### Dev
