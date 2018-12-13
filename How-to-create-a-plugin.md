@@ -1,6 +1,6 @@
 A plugin is just a maven project compiled as a "fat jar", that means all external dependencies of the plugin must be contained in that jar.
 # Project Setup
-Generally there is no difference between a predefined amy plguin in this repository and a 3rd party plugin.
+Generally there is no difference between a predefined Amy plugin in this repository and a 3rd party plugin.
 But because of the slightly different build process(multi plugin build) in this repository there are two setup guides.
 One for [[internal plugin setup|How-to-create-a-plugin#Internal-plugin]] and one for [[3rd party plugin setup|How-to-create-a-plugin#3rd-party-plugin]].
 ## Internal plugin
@@ -40,7 +40,7 @@ Finally start implementing the new plugin.
 ### Maven POM
 #### Using the amy-plugin parent pom
 You can use the `amy-plugin` pom as parent.
-Every thing needed to build the project is in this `amy-plugin` pom.
+Everything needed to build the project is in this `amy-plugin` pom.
 So the basic pom of your plugin looks like this:
 ```
 <project xmlns="http://maven.apache.org/POM/4.0.0"
@@ -58,13 +58,9 @@ So the basic pom of your plugin looks like this:
         <!-- Optional blocks like dependencies here -->
 </project>
 ```
-Currently `amy-plugin` pom is not available through a maven repository and therefore must be build by hand.
-This can be done by run `mvn install` in the directory where the `amy-plugin` pom is located(`plugins/` of the Amy repo).
-This must be done when there are changes/new version of Amy.
-
 #### Adding the maven plugin config by hand
 Instead of having the `amy-plugin` as parent, you may use your own parent pom.
-Then you have to setup the build proccess in the pom by your self.
+Then you have to setup the build process in the pom by your self.
 This is how the build config looks like in the `amy-plugin` pom.
 ```
 <build>
@@ -142,10 +138,8 @@ You may have to set the Java version for details see [Setting the Java Compiler]
 The plugin does not contain the main method.
 The main Method is included in the Amy Application Server, in our case `io.github.amyassist.amy.core.Main`.
 So to run the plugin we must start the Amy Application Server and tell them to load the plugin.
-The Amy Application Server is currently not available pre built, so you must build it.
-Run `mvn install` in the Amy repo.
-This will create `amy-master-node/target/amy-master-node.jar`.
-Copy the file to a persistent location.
+The Amy Application Server can be downloaded from the [GitHub releases](https://github.com/AmyAssist/Amy/releases).
+Download `amy-master-node.jar` to a persistent location.
 #### Eclipse Setup
 1. Create a new Run Configuration
 2. set the Main class to `io.github.amyassist.amy.core.Main`
