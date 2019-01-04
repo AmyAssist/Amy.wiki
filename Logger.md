@@ -35,7 +35,21 @@ The five logging levels used by Log are (in order):
 4. warn
 5. error (the most serious)
 
+# Set the visible log level
+By default only warnings and errors are shown in the log.
+You can change this by setting the log level of the logger.
+You don't have to change any code, the logger prints all logged data higher or equal to the log level to the console.
+Use the console and type:
+```
+log <logLevel>
+```
+to set the global log level.
+Every package can have its own log level.
+```
+log <packageName> <logLevel>
+```
+More specific setting will override the other settings.
+
 # Debugging
 To debug a problem you want more verbose output from amy.
-Therefore you can lower the logger log level in the `core/src/main/resources/logback.xml` root logger.
-You don't have to change any code, the logger prints all logged data higher or equal to the log level to the console.
+Therefore you can lower the logger log level in the `logger/src/main/resources/logback.xml` or use the [console command](#set-the-visible-log-level).
