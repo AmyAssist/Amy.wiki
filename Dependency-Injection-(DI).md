@@ -7,10 +7,10 @@ We use Annotations because they are simple to use and visible in the code.
 ## What is a Service
 We are programming in Java and in Java everything is an object, so a Service is also an object.
 In Java objects have a types, so a Service have a type.
-To work with Services we need a something to specify Services, there are service descriptions for this.
-The relation between Service Description and Service is like the relation between interface and object.
+To work with Services we need a means to specify Services, there are service descriptions for this.
+The relation between Service Descriptions and Services is like the relation between interfaces and objects in Java.
 The Service Description describes what the Service can do, but not how.
-But why we don't use Java interfaces to des describe Services or objects?
+But why we don't use Java interfaces to describe Services or objects?
 The Service Description extends the possibility of specifying the Service, not only with its type but with custom attributes.
 So there can be multiple Services with the same type but different Service Descriptions.
 
