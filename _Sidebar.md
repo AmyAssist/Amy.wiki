@@ -32,5 +32,5 @@
  - [[How to create a plugin|How-to-create-a-plugin]]
  - [[How to test|How-to-Test]]
  - [[How to use the script tools|How-to-use-the-script-tools]]
- - [[CI Pipeline||CI-Pipeline]]
+ - [[CI Pipeline|CI-Pipeline]]
  - [[Issues|Issues]]
